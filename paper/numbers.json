@@ -1,0 +1,99 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "gap for 1 clauses",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "gap for 7 clauses",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "gap for 2 clauses",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "gap for 4 clauses",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "gap for 8 clauses",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {
+    "gamma": "$x\\lor x\\lor x$ and its negation & $2$ & $1$ & $5/6$\\\\\n$\\pm x\\lor\\pm x\\lor\\pm y$, equal signs at $x$ & $4$ & $1$ & $31/30$\\\\\n$\\pm x\\lor\\pm y\\lor\\pm z$, all signs & $8$ & $1$ & $7/6$\\\\"
+  },
+  "values": {
+    "bitshigh": {
+      "auxiliary": false,
+      "key": "bitshigh",
+      "note": "",
+      "ratio": null,
+      "raw": "2428",
+      "tex": "2428",
+      "word": "two thousand four hundred twenty-eight"
+    },
+    "bitslow": {
+      "auxiliary": false,
+      "key": "bitslow",
+      "note": "",
+      "ratio": null,
+      "raw": "2427",
+      "tex": "2427",
+      "word": "two thousand four hundred twenty-seven"
+    },
+    "liftlarge": {
+      "auxiliary": false,
+      "key": "liftlarge",
+      "note": "",
+      "ratio": null,
+      "raw": "220",
+      "tex": "220",
+      "word": "two hundred twenty"
+    },
+    "liftsmall": {
+      "auxiliary": false,
+      "key": "liftsmall",
+      "note": "",
+      "ratio": null,
+      "raw": "52",
+      "tex": "52",
+      "word": "fifty-two"
+    },
+    "mexp": {
+      "auxiliary": false,
+      "key": "mexp",
+      "note": "",
+      "ratio": null,
+      "raw": "735",
+      "tex": "735",
+      "word": null
+    },
+    "mhigh": {
+      "auxiliary": false,
+      "key": "mhigh",
+      "note": "",
+      "ratio": null,
+      "raw": "2.71",
+      "tex": "2.71",
+      "word": null
+    },
+    "mlow": {
+      "auxiliary": false,
+      "key": "mlow",
+      "note": "",
+      "ratio": null,
+      "raw": "2.52",
+      "tex": "2.52",
+      "word": null
+    }
+  }
+}
