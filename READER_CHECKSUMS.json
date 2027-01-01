@@ -1,0 +1,336 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that an earlier audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does. The two digests of such a file belong to two stages. Audited: `dossier_sha256` is the digest at an earlier audit, before the comments were edited. Shipped: `reader_sha256` is the digest in the commit that holds this list, and `per_file_sha256` in `receipt.json`, which was issued again after those edits, gives the same one for each file it lists. The signature of the Lean code, `dossier_code_sha256`, is the same at both stages. `per_file_sha256` in `receipt.json` lists only Lean files; for the other files named here, this list is the source.",
+  "files": [
+    {
+      "path": ".zenodo.json",
+      "source_sha256": "1d1c7b8f26636b5e98a4e713f9dac3c2d38e89f5fbb96d132b0b66cf6df00bb0",
+      "source_lines": 123,
+      "reader_sha256": "bfa2ac372bf3b8647e052ffe0fbad986d67b4e9130101eead0108c99711ba48b",
+      "reader_lines": 153,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "CITATION.cff",
+      "source_sha256": "f7fadd5131f4d0a9c955f3cc7038c0804a6dd7174e26a032d4578bae47281af7",
+      "source_lines": 10,
+      "reader_sha256": "22f16825261be83ae6c828870a91323f8cd0aeeab5536416bcda57b04e42c85a",
+      "reader_lines": 11,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "FactorWidthTwoPptChannelCompositions/Boundary/Cone.lean",
+      "source_sha256": "67e680c5b5d4230785aaf84334ec3d2cbeb5c57a6b43c3acd3a11d2a4d8a2598",
+      "source_lines": 258,
+      "reader_sha256": "67e680c5b5d4230785aaf84334ec3d2cbeb5c57a6b43c3acd3a11d2a4d8a2598",
+      "reader_lines": 258,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "c798c4c662ab566c1fae9c6cf97466369f25be2a116c1516afbdf457ddfbe927",
+      "dossier_code_sha256": "8bb14eac86aef9894759ca921811bfd2d837d85a75a19027fd99934a1420b435",
+      "dossier_doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          68,
+          false,
+          "decl_doc"
+        ],
+        [
+          78,
+          false,
+          "decl_doc"
+        ],
+        [
+          141,
+          false,
+          "decl_doc"
+        ],
+        [
+          151,
+          false,
+          "decl_doc"
+        ],
+        [
+          164,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "FactorWidthTwoPptChannelCompositions/Seed/Boundary.lean",
+      "source_sha256": "336710cd58f5dafe8740679107ec70b13dc91e22f2cc8302e3aeeecc27de312a",
+      "source_lines": 143,
+      "reader_sha256": "336710cd58f5dafe8740679107ec70b13dc91e22f2cc8302e3aeeecc27de312a",
+      "reader_lines": 143,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "ab31b7819b1d3a1f9495ce43137d76ee40772f4a4e7685338802433f249ec88d",
+      "dossier_code_sha256": "54fda22fc5c23fa330e61fc40f71842b95d16c0d9c25cfd18e12929a1fc0312e",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "FactorWidthTwoPptChannelCompositions/Seed/Data.lean",
+      "source_sha256": "a7dfc1d979ab19fa5a0b96b787197ec51e7ef91c85c9a7d46d891fac7163c319",
+      "source_lines": 108,
+      "reader_sha256": "a7dfc1d979ab19fa5a0b96b787197ec51e7ef91c85c9a7d46d891fac7163c319",
+      "reader_lines": 108,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "b38c888b2daad936ee4f64959dbd7a2115a02537c364b94cf76ba321012fd8c6",
+      "dossier_code_sha256": "876277345750af436dab5c1394848058627ce526afc435cb33465cd092ccb289",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "FactorWidthTwoPptChannelCompositions/Seed/Exists.lean",
+      "source_sha256": "03139802009c30703e1d5ac59fb4a4daa212ad39f86f029db8d6ccf0e70b0e23",
+      "source_lines": 30,
+      "reader_sha256": "03139802009c30703e1d5ac59fb4a4daa212ad39f86f029db8d6ccf0e70b0e23",
+      "reader_lines": 30,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "a48759e275c79dd8abeaac0b43529b560c9e09b32e478795c59de832d91ead82",
+      "dossier_code_sha256": "bf068f8a9d3033538b65e503d9e2d47c834c046bb85ff9238d81c126c29a794f",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "FactorWidthTwoPptChannelCompositions/fidelity-packet-record.json",
+      "source_sha256": "45d214071521f05e9efabf134c86b7d743567106027d0d33516cfcfc848dcde4",
+      "source_lines": 95,
+      "reader_sha256": "12a526c5b666f5125ea3d417a162f13aad7638b5f3d156c27c904adb9833d528",
+      "reader_lines": 90,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "FactorWidthTwoPptChannelCompositions/fidelity.json",
+      "source_sha256": "d1bbd4a9a6efba72bdbd9106b0f7cb6e5c6d57a72d6559187ec4f8fbe06abd72",
+      "source_lines": 536,
+      "reader_sha256": "fc9b51d42133edd68ec6d542de2c6f05e61e9e83016b82e8471ec1cbf11c66ef",
+      "reader_lines": 504,
+      "summary": "standalone reader metadata export; shipped source digests recomputed; reader prose normalized"
+    },
+    {
+      "path": "FactorWidthTwoPptChannelCompositions/receipt.json",
+      "source_sha256": "151ef1455503b20a4ce30233b1a0026666e37e087b0465388f9a4e60461a1be5",
+      "source_lines": 12091,
+      "reader_sha256": "7cfd687c5740a420d7f1727a154497bcec7d38c49f3239f33c5f2882e2b2008a",
+      "reader_lines": 11444,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "d0674853f9d3e3beab7d2817354d72b07b0304f23a2481d09998e8567692dcac",
+      "source_lines": 256,
+      "reader_sha256": "7b2d57072701f174f492a916497e12a135a91163ae5f63a59067ff727ac0d720",
+      "reader_lines": 256,
+      "summary": "reader prose normalized; reader checksum note added"
+    },
+    {
+      "path": "formalization.yaml",
+      "source_sha256": "6ac4d334355878edd6e6589b9d91d03702963a131b1adfa651b00de5ace5dbb2",
+      "source_lines": 462,
+      "reader_sha256": "b759b443c047cae793eb8b3efb7dbcddad90227be17ca0a48a32cb9697ce91b6",
+      "reader_lines": 441,
+      "summary": "standalone reader metadata export; reader prose normalized"
+    },
+    {
+      "path": "sources/litsearch.md",
+      "source_sha256": "6879a3155bee55a0fa8c926aa653222b23ac573b6206673087a9043b1aa1eee5",
+      "source_lines": 74,
+      "reader_sha256": "234419392c35e3334ad9ef649bfc87137a41af1fa88bb77b63e0960f5940e801",
+      "reader_lines": 76,
+      "summary": "standalone reader metadata export; relative paths normalized"
+    },
+    {
+      "path": "sources/proof.md",
+      "source_sha256": "4ac5837328301fbfe6d3c60a546a8e26fb619bb03ab7eaa84ce718577699164f",
+      "source_lines": 1386,
+      "reader_sha256": "03c5407966b59ec1bc391a86f917b3b5cdefe0fcc2d645c276ab3ecbc66bd1bc",
+      "reader_lines": 1388,
+      "summary": "standalone reader metadata export"
+    }
+  ]
+}

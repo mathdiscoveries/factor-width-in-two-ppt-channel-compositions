@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "FactorWidthTwoPptChannelCompositions.docMap_comp",
+    "FactorWidthTwoPptChannelCompositions.encoding",
+    "FactorWidthTwoPptChannelCompositions.linear_growth",
+    "FactorWidthTwoPptChannelCompositions.fw_gap_np_hard",
+    "FactorWidthTwoPptChannelCompositions.fw_gap_np_hard_ge",
+    "FactorWidthTwoPptChannelCompositions.doc_fw_encoding_gap_np_hard"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

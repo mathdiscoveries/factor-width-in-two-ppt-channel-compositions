@@ -1,0 +1,504 @@
+{
+  "schema_version": 2,
+  "discipline": "physics",
+  "sources_sha256": "36cbeaf572d4a69cc346f8cd2eb7595f9d3a5053e3be23293d632a0dedb5cecd",
+  "scope": {
+    "axiom_reports": 1250,
+    "compared_theorems": 6,
+    "supporting": 1244,
+    "note": "FactorWidthTwoPptChannelCompositions/Verify.lean runs #print axioms on 1,250 declarations: the 6 library theorems that prove the statements compared in Challenge.lean and 1,244 other declarations. Verify.lean queries no other declaration, and a program wrote these counts from Lean's own list after the audit. The field is_main is this audit's mark on its own list of claims. It marks 6 of the 7 claims, C1 to C5 and C7. C1 combines C2 without its last sentence, C3 and C5 for one m, and it is counted separately from them. C1 and C5 name the same declaration, doc_fw_encoding_gap_np_hard, and C5 is its third part. The companion paper keeps a count of its own: it marks 5 of its 26 tracked statements as main. After the audit, AI systems corrected the wording of this record. Each new passage was then read by an AI system in a separate session that had not written it."
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "is_main": true,
+      "informal_statement": "**Theorem.** There is an absolute integer m ≥ 3 with the following properties. [Theorem context: Assuming Theorem 6.5 of Håstad, there is one integer m >= 3 with three properties: the encoding of encoding with this m (without its last clause); the NP-hardness of fw_gap_np_hard; and NP-hardness under polynomial-time many-one reductions of distinguishing TCP width at most k from TCP width greater than (1 + 1/256)k for the composite triple of two triples of rational d x d matrices and a natural number k, all given in binary, under the promise that both triples are real DOC triples in the symmetric convention whose maps are strictly PPT quantum channels, their composition is entanglement breaking, both composite coherence matrices have factor width at most m, and k >= m. The theorem asserts only that such an m exists.]",
+      "lean_theorem": "FactorWidthTwoPptChannelCompositions.doc_fw_encoding_gap_np_hard",
+      "lean_statement_sha256": "0175be93b053d223e4c85248500817f79ae19a41606df2337ac508ec60bc76fa",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "FactorWidthTwoPptChannelCompositions.doc_fw_encoding_gap_np_hard chooses one natural m ≥ 3 before all matrix inputs and the two hardness assertions. The encoding includes the four factor coherence bounds and both composite bounds. Its inequalities force equality above and at m. The matrix conjunct has the PSD promise of C3. The channel conjunct uses this same m for the coherence and threshold promises of C5. Lean proves this claim only under Håstad’s Theorem 6.5, FactorWidthTwoPptChannelCompositions.HastadE3SAT (the premise hH)."
+    },
+    {
+      "id": "C2",
+      "is_main": true,
+      "informal_statement": "(A) For every integer n ≥ 1 and every real positive semidefinite n × n matrix X there are two real PPT diagonal-orthogonal covariant (DOC) quantum channels Φ₁, Φ₂ on M_{2mn}(C), both with positive definite Choi matrix and positive definite partially transposed Choi matrix, such that Φ₁ ∘ Φ₂ is entanglement breaking, both coherence matrices of Φ₁ ∘ Φ₂ have factor width at most m, and the TCP width w of Φ₁ ∘ Φ₂ satisfies fw(X) ≤ w ≤ max{m, fw(X)}. In particular w = fw(X) whenever fw(X) ≥ m.",
+      "lean_theorem": "FactorWidthTwoPptChannelCompositions.encoding",
+      "lean_statement_sha256": "50aed7efec92030b77dd1f6ba72ce60f8e86130f85c503282242f12d37ec2985",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "FactorWidthTwoPptChannelCompositions.encoding takes every real PSD input of order n ≥ 1, including zero, and supplies two real symmetric-coherence DOC triples of order 2mn. Both maps preserve trace and have positive definite Choi and partially transposed Choi matrices. The ordered composition is entanglement breaking. The statement bounds both coherences of each factor and of the product, gives the two width inequalities and explicitly gives equality when the input width is at least m. No cited premise is needed."
+    },
+    {
+      "id": "C3",
+      "is_main": true,
+      "informal_statement": "3. **Hardness for matrices.** The same hardness assertion holds for ordinary factor width of rational real PSD matrices: given such a matrix X and an integer k, it is NP-hard under polynomial-time many-one reductions to distinguish fw(X) ≤ k from fw(X) > (1 + 1/256)k.",
+      "lean_theorem": "FactorWidthTwoPptChannelCompositions.fw_gap_np_hard",
+      "lean_statement_sha256": "d871bb2e851e7bb3f16e5d851de8b3e08e1369d7d3d381c51568f17bcd6d35fc",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "FactorWidthTwoPptChannelCompositions.fw_gap_np_hard gives every NP bit language a polynomial-time reduction with PSD outputs after entrywise rational-to-real conversion. The tests are width ≤ k and width strictly above 257k/256. Natural output thresholds are legitimate integer instances, so restricting the image this way preserves hardness for the quoted problem. Lean proves this claim only under Håstad’s Theorem 6.5, FactorWidthTwoPptChannelCompositions.HastadE3SAT (the premise hH).",
+      "nonvacuous_witness": "FactorWidthTwoPptChannelCompositions.Sanity.fw_gap_np_hard_nonvacuous"
+    },
+    {
+      "id": "C4",
+      "is_main": true,
+      "informal_statement": "(B) Given a rational real PSD matrix X and an integer k, it is NP-hard under polynomial-time many-one reductions to distinguish fw(X) ≤ k from fw(X) > (1 + 1/256)k, also under the promise k ≥ m.\n\n> This remains true under the promise k ≥ k_min, for any fixed k_min.",
+      "lean_theorem": "FactorWidthTwoPptChannelCompositions.fw_gap_np_hard_ge",
+      "lean_statement_sha256": "c469cb18e08f49233837f9fa19db319ff7bc456126fbf87ed4cd70d2943d65aa",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "FactorWidthTwoPptChannelCompositions.fw_gap_np_hard_ge quantifies over every fixed natural lower bound before the reduction. Each output is PSD with k at least that bound, with the same strict gap. One can take the common m, or the nonnegative ceiling of any fixed real lower bound. The reduction may depend on the fixed minimum. Lean proves this claim only under Håstad’s Theorem 6.5, FactorWidthTwoPptChannelCompositions.HastadE3SAT (the premise hH).",
+      "nonvacuous_witness": "FactorWidthTwoPptChannelCompositions.Sanity.fw_gap_np_hard_ge_nonvacuous"
+    },
+    {
+      "id": "C5",
+      "is_main": true,
+      "informal_statement": "(C) Given two rational real PPT DOC channels and an integer k, it is NP-hard under polynomial-time many-one reductions to distinguish TCP width at most k from TCP width greater than (1 + 1/256)k for their composition, even under the simultaneous promises that both channels are strictly PPT, their composition is entanglement breaking, both coherence matrices of the composition have factor width at most m, and k ≥ m. The input size is the binary length of the two triples and of k. [Theorem context: Assuming Theorem 6.5 of Håstad, there is one integer m >= 3 with three properties: the encoding of encoding with this m (without its last clause); the NP-hardness of fw_gap_np_hard; and NP-hardness under polynomial-time many-one reductions of distinguishing TCP width at most k from TCP width greater than (1 + 1/256)k for the composite triple of two triples of rational d x d matrices and a natural number k, all given in binary, under the promise that both triples are real DOC triples in the symmetric convention whose maps are strictly PPT quantum channels, their composition is entanglement breaking, both composite coherence matrices have factor width at most m, and k >= m. The theorem asserts only that such an m exists.]",
+      "lean_theorem": "FactorWidthTwoPptChannelCompositions.doc_fw_encoding_gap_np_hard",
+      "lean_statement_sha256": "0175be93b053d223e4c85248500817f79ae19a41606df2337ac508ec60bc76fa",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "The last conjunct of FactorWidthTwoPptChannelCompositions.doc_fw_encoding_gap_np_hard uses FactorWidthTwoPptChannelCompositions.encDOCPair and FactorWidthTwoPptChannelCompositions.DOCPairInstance.Promise. Both rational triples must give strictly PPT real DOC channels, their ordered composite must be entanglement breaking, its two coherence widths must be at most the same m, and k ≥ m. The tests compare the TCP width of that composite with k and 257k/256, strictly on the NO side. The bit string includes the dimension, the six matrices and k. Lean proves this claim only under Håstad’s Theorem 6.5, FactorWidthTwoPptChannelCompositions.HastadE3SAT (the premise hH)."
+    },
+    {
+      "id": "C6",
+      "is_main": false,
+      "informal_statement": "**Lemma 1.3 (composition).** For real triples with symmetric coherences, Φ_{A,B,B} ∘ Φ_{D,E,E} = Φ_{P,V,V} with P = AD, V_ii = P_ii and V_ij = 2B_ij E_ij for i ≠ j.",
+      "lean_theorem": "FactorWidthTwoPptChannelCompositions.docMap_comp",
+      "lean_statement_sha256": "7ee4a478a09d9bf3e2163d0f6f9987ca46b2fad71abe8ece6b8f527b821360ff",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "FactorWidthTwoPptChannelCompositions.docMap_comp proves function equality for arbitrary real triples with the second map applied first. Substitute (A,B,B) and (D,E,E) into FactorWidthTwoPptChannelCompositions.DOCTriple.comp. The population becomes AD, both diagonals come from AD, and symmetry of E makes both crossed sums equal to 2BᵢⱼEᵢⱼ off the diagonal.",
+      "nonvacuous_witness": "FactorWidthTwoPptChannelCompositions.Sanity.docMap_comp_nonvacuous"
+    },
+    {
+      "id": "C7",
+      "is_main": true,
+      "informal_statement": "**Corollary (linear growth).** Let m be as in Theorem A.\n>\n> 1. For every k ≥ m there are two strictly PPT DOC channels on M_{2mk}(C) whose composition is\n>    entanglement breaking and has TCP width exactly k, while its coherence matrices have factor width\n>    at most m.\n> 2. For all d ≥ 1 we have W(d) ≤ d, and for all d ≥ 2m² we have ⌊d/(2m)⌋ ≤ W(d).",
+      "lean_theorem": "FactorWidthTwoPptChannelCompositions.linear_growth",
+      "lean_statement_sha256": "3d4746c2bd403a91310db684ba0afbc63146eefb3d1cf7377315b0eaf26d66dc",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "FactorWidthTwoPptChannelCompositions.linear_growth gives the encoding and both conclusions with a single m ≥ 3. For each k ≥ m the examples have order 2mk and exact width k. The maximum of FactorWidthTwoPptChannelCompositions.compWidths is attained at a finite natural number for every d, even zero. It is at most d and at least ⌊d/(2m)⌋ for d ≥ 2m². FactorWidthTwoPptChannelCompositions.Growth.growth_of_encoding proves these consequences for any m satisfying the stated encoding with the factor bounds."
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "FactorWidthTwoPptChannelCompositions.HastadE3SAT",
+      "kind": "division_operator",
+      "justification": "FactorWidthTwoPptChannelCompositions.HastadE3SAT uses real division by 8 in both fractions. The open interval 0 < ε < 1/8 keeps 7/8 + ε below one, and the NO test separately requires a nonempty clause list."
+    },
+    {
+      "declaration": "FactorWidthTwoPptChannelCompositions.doc_fw_encoding_gap_np_hard",
+      "kind": "division_operator",
+      "justification": "FactorWidthTwoPptChannelCompositions.doc_fw_encoding_gap_np_hard uses division in the extended nonnegative reals in both gaps. The denominator 256 is finite and nonzero. Both strict comparisons use exactly 257k/256."
+    },
+    {
+      "declaration": "FactorWidthTwoPptChannelCompositions.fw",
+      "kind": "junk_value_api",
+      "justification": "FactorWidthTwoPptChannelCompositions.fw takes an extended-natural infimum. An empty feasible set yields top. FactorWidthTwoPptChannelCompositions.GFW_of_posSemidef provides level n for PSD matrices, and FactorWidthTwoPptChannelCompositions.fw_le_iff identifies every finite upper bound with actual membership."
+    },
+    {
+      "declaration": "FactorWidthTwoPptChannelCompositions.fw_gap_np_hard",
+      "kind": "division_operator",
+      "justification": "FactorWidthTwoPptChannelCompositions.fw_gap_np_hard uses the finite extended-real fraction 1/256. The natural threshold is coerced before multiplication. Equality at 257k/256 fails the NO test even when k is divisible by 256."
+    },
+    {
+      "declaration": "FactorWidthTwoPptChannelCompositions.fw_gap_np_hard_ge",
+      "kind": "division_operator",
+      "justification": "FactorWidthTwoPptChannelCompositions.fw_gap_np_hard_ge uses extended nonnegative real division by the nonzero constant 256. The inclusive minimum on k leaves the strict 257k/256 comparison unchanged, including when the minimum is zero."
+    },
+    {
+      "declaration": "FactorWidthTwoPptChannelCompositions.linear_growth",
+      "kind": "division_operator",
+      "justification": "FactorWidthTwoPptChannelCompositions.linear_growth takes the intended natural floor. The hypothesis m ≥ 3 gives 2m ≥ 6. The lower estimate begins at d = 2m², where the quotient is m."
+    },
+    {
+      "declaration": "FactorWidthTwoPptChannelCompositions.tcpWidth",
+      "kind": "junk_value_api",
+      "justification": "FactorWidthTwoPptChannelCompositions.tcpWidth assigns top to an empty set of feasible levels. FactorWidthTwoPptChannelCompositions.tcpWidth_le_iff identifies a finite upper bound with a decomposition. FactorWidthTwoPptChannelCompositions.Growth.isRealDOC_comp, FactorWidthTwoPptChannelCompositions.docMap_comp and FactorWidthTwoPptChannelCompositions.Growth.tcpWidth_le_of_isEntanglementBreaking bound every promised product by its order, including in the NO case."
+    }
+  ],
+  "domain_model_checks": [
+    {
+      "decl": "FactorWidthTwoPptChannelCompositions.DOCTriple.comp",
+      "discipline": "physics",
+      "canonical_reference": "S. Singh and I. Nechita, Diagonal unitary and orthogonal symmetries in quantum theory, Quantum 5 (2021), 519, Lemma 9.3. The proof gives the equal-coherence case in §1.2, Lemma 1.3. See Challenge.lean, FactorWidthTwoPptChannelCompositions.DOCTriple.comp.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "FactorWidthTwoPptChannelCompositions.DOCTriple.comp forms the ordered population product and copies its diagonal to both coherences. Off the diagonal the two entries are BᵢⱼB′ᵢⱼ + CᵢⱼC′ⱼᵢ and BᵢⱼC′ᵢⱼ + CᵢⱼB′ⱼᵢ. No symmetry is assumed."
+    },
+    {
+      "decl": "FactorWidthTwoPptChannelCompositions.DOCTriple",
+      "discipline": "physics",
+      "canonical_reference": "S. Singh and I. Nechita, Diagonal unitary and orthogonal symmetries in quantum theory, Quantum 5 (2021), 519. The proof introduces the three matrices in §1.2. See Challenge.lean, FactorWidthTwoPptChannelCompositions.DOCTriple.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "FactorWidthTwoPptChannelCompositions.DOCTriple stores three real d by d matrices A, B and C. The record imposes no symmetry, common diagonal or positivity conditions."
+    },
+    {
+      "decl": "FactorWidthTwoPptChannelCompositions.docMap",
+      "discipline": "physics",
+      "canonical_reference": "S. Singh and I. Nechita, Diagonal unitary and orthogonal symmetries in quantum theory, Quantum 5 (2021), 519. The proof gives the action on matrix units in §1.2. See Challenge.lean, FactorWidthTwoPptChannelCompositions.docMap.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "FactorWidthTwoPptChannelCompositions.docMap acts on a complex matrix Y by applying the real population matrix to its diagonal and sending each off-diagonal entry to BᵢⱼYᵢⱼ + CᵢⱼYⱼᵢ. The reversed entry is unconjugated."
+    },
+    {
+      "decl": "FactorWidthTwoPptChannelCompositions.tcpWidth",
+      "discipline": "physics",
+      "canonical_reference": "A. Gulati, I. Nechita and S.-J. Park, Factor widths and compositions of DOC maps, arXiv:2612.34631v1 (2026). The proof defines the minimum in §1.3. This work extends it by infinity. See Challenge.lean, FactorWidthTwoPptChannelCompositions.tcpWidth.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "FactorWidthTwoPptChannelCompositions.tcpWidth takes the infimum in the extended naturals of the levels satisfying FactorWidthTwoPptChannelCompositions.InTCP. Infeasibility at every level gives infinity. The zero triple admits level zero."
+    },
+    {
+      "decl": "FactorWidthTwoPptChannelCompositions.InTCP",
+      "discipline": "physics",
+      "canonical_reference": "A. Gulati, I. Nechita and S.-J. Park, Factor widths and compositions of DOC maps, arXiv:2612.34631v1 (2026). The proof specifies the atoms and union of supports in §1.3. See Challenge.lean, FactorWidthTwoPptChannelCompositions.InTCP.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "FactorWidthTwoPptChannelCompositions.InTCP requires one finite family of complex vector pairs for all three sums. Each pair has at most k indices with either entry nonzero. The population uses squared moduli and the two Gram sums use the entrywise products x ⊙ y and x ⊙ conj(y). The family may be empty."
+    },
+    {
+      "decl": "FactorWidthTwoPptChannelCompositions.fw",
+      "discipline": "physics",
+      "canonical_reference": "A. Gulati, I. Nechita and S.-J. Park, Factor widths and compositions of DOC maps, arXiv:2612.34631v1 (2026). For the earlier account, the source credits the zbMATH review Zbl 1098.15014 of E. G. Boman, D. Chen, O. Parekh and S. Toledo, On factor width and symmetric H-matrices. The proof defines the least feasible level in §1.1. This work supplies the extended value. See Challenge.lean, FactorWidthTwoPptChannelCompositions.fw.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "FactorWidthTwoPptChannelCompositions.fw takes the extended-natural infimum of the k for which the real matrix belongs to FactorWidthTwoPptChannelCompositions.FW. A matrix with no feasible level has value infinity, and the zero matrix has value zero."
+    },
+    {
+      "decl": "FactorWidthTwoPptChannelCompositions.FW",
+      "discipline": "physics",
+      "canonical_reference": "A. Gulati, I. Nechita and S.-J. Park, Factor widths and compositions of DOC maps, arXiv:2612.34631v1 (2026). For the earlier account, the source credits the zbMATH review Zbl 1098.15014 of E. G. Boman, D. Chen, O. Parekh and S. Toledo, On factor width and symmetric H-matrices. The proof gives the real cone and zero level in §1.1. See Challenge.lean, FactorWidthTwoPptChannelCompositions.FW.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "FactorWidthTwoPptChannelCompositions.FW collects real n by n matrices expressible as finite sums of vvᵀ with at most k nonzero coordinates per real vector. An empty sum is allowed and level zero contains precisely zero."
+    },
+    {
+      "decl": "FactorWidthTwoPptChannelCompositions.IsEntanglementBreaking",
+      "discipline": "physics",
+      "canonical_reference": "A. Gulati, I. Nechita and S.-J. Park, Factor widths and compositions of DOC maps, arXiv:2612.34631v1 (2026), Proposition 2.10. The proof gives the separability criterion in §1.3. See Challenge.lean, FactorWidthTwoPptChannelCompositions.IsEntanglementBreaking.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "FactorWidthTwoPptChannelCompositions.IsEntanglementBreaking requires FactorWidthTwoPptChannelCompositions.choi to be a finite sum of outer products of complex product vectors with their conjugates. The sum may be empty. The predicate imposes no trace, normalization or linearity condition."
+    },
+    {
+      "decl": "FactorWidthTwoPptChannelCompositions.choi",
+      "discipline": "physics",
+      "canonical_reference": "M.-D. Choi, Completely positive linear maps on complex matrices, Linear Algebra Appl. 10 (1975), 285–290. The proof states the matrix-unit convention in §1.2. See Challenge.lean, FactorWidthTwoPptChannelCompositions.choi.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "FactorWidthTwoPptChannelCompositions.choi places entry (k,l) of the image of the matrix unit Eᵢⱼ at row (i,k), column (j,l). It takes an arbitrary function on complex square matrices and includes no normalization factor."
+    },
+    {
+      "decl": "FactorWidthTwoPptChannelCompositions.IsStrictPPT",
+      "discipline": "physics",
+      "canonical_reference": "A. Peres, Separability criterion for density matrices, Phys. Rev. Lett. 77 (1996), 1413–1415 for partial transposition. Defined by this work for strict positivity. The proof states the strict test in §1.2. See Challenge.lean, FactorWidthTwoPptChannelCompositions.IsStrictPPT.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "FactorWidthTwoPptChannelCompositions.IsStrictPPT requires positive definiteness of both FactorWidthTwoPptChannelCompositions.choi and its image under FactorWidthTwoPptChannelCompositions.partialTranspose. There is no trace or linearity hypothesis."
+    },
+    {
+      "decl": "FactorWidthTwoPptChannelCompositions.partialTranspose",
+      "discipline": "physics",
+      "canonical_reference": "A. Peres, Separability criterion for density matrices, Phys. Rev. Lett. 77 (1996), 1413–1415. The proof fixes the second factor in §1.2. See Challenge.lean, FactorWidthTwoPptChannelCompositions.partialTranspose.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "FactorWidthTwoPptChannelCompositions.partialTranspose reads the entry of J at ((i,l),(j,k)) to form the entry at ((i,k),(j,l)), exchanging the second indices without conjugation."
+    },
+    {
+      "decl": "FactorWidthTwoPptChannelCompositions.IsChannel",
+      "discipline": "physics",
+      "canonical_reference": "S. Singh and I. Nechita, Diagonal unitary and orthogonal symmetries in quantum theory, Quantum 5 (2021), 519 and M.-D. Choi, Completely positive linear maps on complex matrices, Linear Algebra Appl. 10 (1975), 285–290. The proof treats trace preservation for DOC maps in §1.2, Lemma 1.2(c). See Challenge.lean, FactorWidthTwoPptChannelCompositions.IsChannel.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "FactorWidthTwoPptChannelCompositions.IsChannel requires positive semidefiniteness of FactorWidthTwoPptChannelCompositions.choi and trace equality on every complex input. The function argument carries no linearity hypothesis."
+    },
+    {
+      "decl": "FactorWidthTwoPptChannelCompositions.DOCTriple.IsRealDOC",
+      "discipline": "physics",
+      "canonical_reference": "S. Singh and I. Nechita, Diagonal unitary and orthogonal symmetries in quantum theory, Quantum 5 (2021), 519. The proof states the real symmetric convention in §1.2. See Challenge.lean, FactorWidthTwoPptChannelCompositions.DOCTriple.IsRealDOC.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "FactorWidthTwoPptChannelCompositions.DOCTriple.IsRealDOC requires symmetry of B and C and equality of both their diagonals to that of A. It imposes no symmetry on A or positivity on any matrix."
+    },
+    {
+      "decl": "FactorWidthTwoPptChannelCompositions.compWidths",
+      "discipline": "physics",
+      "canonical_reference": "Defined by this work. The linear growth corollary defines W(d) in its opening paragraph. See Challenge.lean, FactorWidthTwoPptChannelCompositions.compWidths.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "FactorWidthTwoPptChannelCompositions.compWidths collects FactorWidthTwoPptChannelCompositions.tcpWidth values of ordered products of real symmetric-coherence DOC triples at order d. Both maps must satisfy FactorWidthTwoPptChannelCompositions.IsPPT and their composition must satisfy FactorWidthTwoPptChannelCompositions.IsEntanglementBreaking. It requires neither trace preservation nor strict positivity."
+    },
+    {
+      "decl": "FactorWidthTwoPptChannelCompositions.IsPPT",
+      "discipline": "physics",
+      "canonical_reference": "A. Peres, Separability criterion for density matrices, Phys. Rev. Lett. 77 (1996), 1413–1415. The proof applies the test to the Choi matrix in §1.2. See Challenge.lean, FactorWidthTwoPptChannelCompositions.IsPPT.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "FactorWidthTwoPptChannelCompositions.IsPPT requires FactorWidthTwoPptChannelCompositions.choi and its transform by FactorWidthTwoPptChannelCompositions.partialTranspose to be positive semidefinite. Singular matrices are allowed and the predicate places no condition on the trace."
+    },
+    {
+      "decl": "FactorWidthTwoPptChannelCompositions.FWInstance",
+      "discipline": "physics",
+      "canonical_reference": "Defined by this work. The proof describes the matrix problem in §0(B) and §4.3. See Challenge.lean, FactorWidthTwoPptChannelCompositions.FWInstance.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "FactorWidthTwoPptChannelCompositions.FWInstance packages a natural order n, a square rational matrix of that order and a natural threshold k. It imposes no PSD test or relation between n and k."
+    },
+    {
+      "decl": "FactorWidthTwoPptChannelCompositions.encFW",
+      "discipline": "physics",
+      "canonical_reference": "Defined by this work. The proof treats binary input size in §4.3. See Challenge.lean, FactorWidthTwoPptChannelCompositions.encFW.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "FactorWidthTwoPptChannelCompositions.encFW concatenates FactorWidthTwoPptChannelCompositions.natCode for the order, FactorWidthTwoPptChannelCompositions.matCode for the matrix and FactorWidthTwoPptChannelCompositions.natCode for the threshold in that order."
+    },
+    {
+      "decl": "FactorWidthTwoPptChannelCompositions.matCode",
+      "discipline": "physics",
+      "canonical_reference": "Defined by this work. The formal specification gives the matrix layout under Bit strings of inputs. See Challenge.lean, FactorWidthTwoPptChannelCompositions.matCode.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "FactorWidthTwoPptChannelCompositions.matCode concatenates FactorWidthTwoPptChannelCompositions.ratCode for each entry of the square rational matrix, traversing rows and then columns in index order. An empty matrix contributes no bits."
+    },
+    {
+      "decl": "FactorWidthTwoPptChannelCompositions.ratCode",
+      "discipline": "physics",
+      "canonical_reference": "Defined by this work. The formal specification gives the rational layout under Bit strings of inputs. See Challenge.lean, FactorWidthTwoPptChannelCompositions.ratCode.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "FactorWidthTwoPptChannelCompositions.ratCode emits the test that the numerator is negative, followed by FactorWidthTwoPptChannelCompositions.natCode for its absolute value and for the denominator of the reduced rational."
+    },
+    {
+      "decl": "FactorWidthTwoPptChannelCompositions.natCode",
+      "discipline": "physics",
+      "canonical_reference": "Defined by this work. The formal specification gives the integer layout under Bit strings of inputs. See Challenge.lean, FactorWidthTwoPptChannelCompositions.natCode.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "FactorWidthTwoPptChannelCompositions.natCode writes one true bit per binary digit, a false delimiter and the binary digits in least-significant-first order. Zero contributes just the delimiter."
+    },
+    {
+      "decl": "FactorWidthTwoPptChannelCompositions.PromiseNPHard",
+      "discipline": "physics",
+      "canonical_reference": "S. Arora and B. Barak, Computational Complexity: A Modern Approach, Cambridge University Press (2009), Chapter 2, for polynomial-time many-one hardness. Defined by this work for the explicit promise and machine formulation. The proof describes the reductions in §§4.1 and 5. See Challenge.lean, FactorWidthTwoPptChannelCompositions.PromiseNPHard.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "FactorWidthTwoPptChannelCompositions.PromiseNPHard quantifies over bit languages satisfying FactorWidthTwoPptChannelCompositions.InNP with identity encoding. Each must have a total polynomial-time machine reduction into the specified code, meeting the promise on every input and the respective tests on members and nonmembers. It does not require the output encoding to be injective."
+    },
+    {
+      "decl": "FactorWidthTwoPptChannelCompositions.InNP",
+      "discipline": "physics",
+      "canonical_reference": "S. Arora and B. Barak, Computational Complexity: A Modern Approach, Cambridge University Press (2009), Definition 2.1. The proof uses NP in §4.1. The formal specification gives the machine version under NP-hardness of promise problems. See Challenge.lean, FactorWidthTwoPptChannelCompositions.InNP.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "FactorWidthTwoPptChannelCompositions.InNP requires a polynomial-time Boolean verifier on FactorWidthTwoPptChannelCompositions.pairCode of the encoded input and a bit certificate. Membership is equivalent to existence of an accepting certificate whose length is polynomially bounded in the encoded input length."
+    },
+    {
+      "decl": "FactorWidthTwoPptChannelCompositions.pairCode",
+      "discipline": "physics",
+      "canonical_reference": "Defined by this work. The formal specification gives the pairing under NP-hardness of promise problems. See Challenge.lean, FactorWidthTwoPptChannelCompositions.pairCode.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "FactorWidthTwoPptChannelCompositions.pairCode marks each bit of the first string with a preceding true bit, ends that field with false and appends the second string unchanged. The first field is self-delimiting."
+    },
+    {
+      "decl": "FactorWidthTwoPptChannelCompositions.HastadE3SAT",
+      "discipline": "physics",
+      "canonical_reference": "J. Håstad, Some optimal inapproximability results, J. ACM 48 (2001), 798–859, Theorem 6.5. The proof quotes the result in §6 and specializes it in §4.1. See Challenge.lean, FactorWidthTwoPptChannelCompositions.HastadE3SAT.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "FactorWidthTwoPptChannelCompositions.HastadE3SAT states FactorWidthTwoPptChannelCompositions.PromiseNPHard for every real 0 < ε < 1/8 with satisfiability on the YES side. NO requires a nonempty list and at most (7/8 + ε) times its length satisfied under each assignment. The separate promise is true for all formulas."
+    },
+    {
+      "decl": "FactorWidthTwoPptChannelCompositions.E3CNF.numSat",
+      "discipline": "physics",
+      "canonical_reference": "J. Håstad, Some optimal inapproximability results, J. ACM 48 (2001), 798–859, Theorem 6.5. The proof counts satisfied clauses in §§4.1 and 6. See Challenge.lean, FactorWidthTwoPptChannelCompositions.E3CNF.numSat.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "FactorWidthTwoPptChannelCompositions.E3CNF.numSat counts clause occurrences for which some literal has its sign equal to the assigned bit. Repeated clauses contribute separately. An empty list gives zero."
+    },
+    {
+      "decl": "FactorWidthTwoPptChannelCompositions.E3CNF",
+      "discipline": "physics",
+      "canonical_reference": "J. Håstad, Some optimal inapproximability results, J. ACM 48 (2001), 798–859, Theorem 6.5. The proof specifies the clause convention in §4.1. See Challenge.lean, FactorWidthTwoPptChannelCompositions.E3CNF.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "FactorWidthTwoPptChannelCompositions.E3CNF stores a natural variable count and a list of clauses. Each clause has three positions containing a bounded variable index and a Boolean sign. Repeated indices and an empty clause list are permitted."
+    },
+    {
+      "decl": "FactorWidthTwoPptChannelCompositions.E3CNF.Satisfiable",
+      "discipline": "physics",
+      "canonical_reference": "J. Håstad, Some optimal inapproximability results, J. ACM 48 (2001), 798–859, Theorem 6.5. The proof defines the YES side in §4.1. See Challenge.lean, FactorWidthTwoPptChannelCompositions.E3CNF.Satisfiable.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "FactorWidthTwoPptChannelCompositions.E3CNF.Satisfiable requires one Boolean assignment under which every listed clause has a position whose sign agrees with the assigned value. The empty clause list satisfies this condition."
+    },
+    {
+      "decl": "FactorWidthTwoPptChannelCompositions.encE3CNF",
+      "discipline": "physics",
+      "canonical_reference": "Defined by this work. The formal specification gives the formula layout under One published result. See Challenge.lean, FactorWidthTwoPptChannelCompositions.encE3CNF.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "FactorWidthTwoPptChannelCompositions.encE3CNF prefixes the variable and clause counts in FactorWidthTwoPptChannelCompositions.natCode, then emits each variable index in that code followed by its sign bit, in clause and position order."
+    },
+    {
+      "decl": "FactorWidthTwoPptChannelCompositions.DOCPairInstance.Promise",
+      "discipline": "physics",
+      "canonical_reference": "Defined by this work. The proof states the simultaneous promises in §0(C) and §5. See Challenge.lean, FactorWidthTwoPptChannelCompositions.DOCPairInstance.Promise.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "FactorWidthTwoPptChannelCompositions.DOCPairInstance.Promise checks the real symmetric DOC convention, channel property and strict PPT for each input. It requires the ordered composition to be entanglement breaking, bounds both composite coherence factor widths by m and requires m ≤ k. It imposes no separate lower bound on m."
+    },
+    {
+      "decl": "FactorWidthTwoPptChannelCompositions.DOCPairInstance",
+      "discipline": "physics",
+      "canonical_reference": "Defined by this work. The proof describes the rational input in §0(C) and §5. See Challenge.lean, FactorWidthTwoPptChannelCompositions.DOCPairInstance.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "FactorWidthTwoPptChannelCompositions.DOCPairInstance stores a natural order d, two ordered triples of rational d by d matrices and a natural threshold k. The record itself imposes no channel conditions."
+    },
+    {
+      "decl": "FactorWidthTwoPptChannelCompositions.DOCPairInstance.second",
+      "discipline": "physics",
+      "canonical_reference": "Defined by this work. The proof orders the factors in §0 and §5. See Challenge.lean, FactorWidthTwoPptChannelCompositions.DOCPairInstance.second.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "FactorWidthTwoPptChannelCompositions.DOCPairInstance.second casts A₂, B₂ and C₂ from rationals to reals entrywise to build the second FactorWidthTwoPptChannelCompositions.DOCTriple at the given order."
+    },
+    {
+      "decl": "FactorWidthTwoPptChannelCompositions.DOCPairInstance.first",
+      "discipline": "physics",
+      "canonical_reference": "Defined by this work. The proof specifies the first factor in §0 and §5. See Challenge.lean, FactorWidthTwoPptChannelCompositions.DOCPairInstance.first.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "FactorWidthTwoPptChannelCompositions.DOCPairInstance.first builds the first FactorWidthTwoPptChannelCompositions.DOCTriple by mapping the rational entries of A₁, B₁ and C₁ into the reals in population and coherence order."
+    },
+    {
+      "decl": "FactorWidthTwoPptChannelCompositions.encDOCPair",
+      "discipline": "physics",
+      "canonical_reference": "Defined by this work. The proof specifies binary length in §0(C) and §5. See Challenge.lean, FactorWidthTwoPptChannelCompositions.encDOCPair.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "FactorWidthTwoPptChannelCompositions.encDOCPair writes the shared order with FactorWidthTwoPptChannelCompositions.natCode, then FactorWidthTwoPptChannelCompositions.matCode for A₁, B₁, C₁, A₂, B₂ and C₂ in sequence, then the threshold with FactorWidthTwoPptChannelCompositions.natCode."
+    }
+  ],
+  "external_hypotheses": [
+    {
+      "citation": "Theorem 6.5 in J. Håstad (2001), Some optimal inapproximability results, J. ACM 48, 798–859",
+      "class": "external_literature_not_in_mathlib",
+      "name": "HastadE3SAT"
+    }
+  ],
+  "open_problems": [],
+  "shipped_source_files": 100
+}

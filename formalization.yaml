@@ -1,0 +1,441 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: v0.4
+project:
+  name: "Factor width in two-PPT-channel compositions"
+  description: There is an integer m >= 3 such that every real positive semidefinite n x n matrix X, n >= 1, is
+    encoded by two strictly PPT real DOC channels on M_{2mn}(C) whose composition is entanglement
+    breaking, has coherence matrices of factor width at most m, and has TCP width w with fw(X) <= w <=
+    max{m, fw(X)}. So the largest TCP width of an entanglement-breaking composition of two PPT real
+    DOC maps on M_d(C) is between floor(d/(2m)) and d for d >= 2m^2. Distinguishing fw(X) <= k from
+    fw(X) > (1 + 1/256)k for rational positive semidefinite X is NP-hard under polynomial-time
+    many-one reductions, also when k is at least any fixed bound. So is the same gap for the TCP width
+    of such compositions of rational channels, with k >= m. Theorem 6.5 of Håstad is a cited
+    hypothesis. Lean proves all 6 compared statements, 3 under that hypothesis. Generated and checked
+    by AI systems. No human mathematician has yet refereed the proof.
+    https://mathdiscoveries.org/results/factor-width-in-two-ppt-channel-compositions
+  authors:
+  - Tyler B. Hughes
+  license: Apache-2.0
+  responsible_maintainers:
+  - Tyler B. Hughes
+classification:
+  arxiv:
+  - quant-ph
+  - math.OC
+  - cs.CC
+  - math.CO
+  msc2020:
+  - 81P40
+  - 15B48
+  - 68Q17
+  - 90C22
+sources:
+- title: "Factor width in two-PPT-channel compositions"
+  authors:
+  - Tyler B. Hughes
+  id: "https://doi.org/10.5281/zenodo.25861433"
+  type: paper
+  location: "https://doi.org/10.5281/zenodo.25861433"
+  relationship: formalizes
+  author_endorsement: participated
+  note: "The companion paper of this package. encoding formalizes its encoding theorem and linear_growth its corollary on linear growth. Under the hypothesis HastadE3SAT, fw_gap_np_hard formalizes its gap theorem for the factor width of matrices, fw_gap_np_hard_ge the corollary for k at least a fixed bound, and doc_fw_encoding_gap_np_hard its gap theorem for the TCP width of compositions of two channels, with one m for the encoding and both gaps. docMap_comp formalizes its composition lemma. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/factor-width-in-two-ppt-channel-compositions."
+- title: Ramanujan graphs
+  authors:
+  - A. Lubotzky
+  - R. Phillips
+  - P. Sarnak
+  id: https://doi.org/10.1007/BF02126799
+  type: paper
+  location: Combinatorica 8 (1988), 261-277; the graphs X^{p,q}
+  relationship: adapts
+  author_endorsement: n/a
+  note: The written proof takes its base graph from the graphs X^{p,q} with p = 17. LPSRamanujan states,
+    for primes p and q congruent to 1 modulo 4 with p a square modulo q and p^2 < q, that a graph with
+    their degree, eigenvalue and girth bounds exists. The proposition omits connectedness and
+    simplicity of the eigenvalue p + 1. Lean neither proves nor assumes it; exists_baseGraph
+    proves the step by an argument of its own.
+- title: Graph theory and probability
+  authors:
+  - P. Erdős
+  id: https://doi.org/10.4153/CJM-1959-003-9
+  type: paper
+  location: Proof of inequality (4); Canadian Journal of Mathematics 11 (1959), 34-38
+  relationship: adapts
+  author_endorsement: n/a
+  note: The proof of inequality (4) removes the edges of the short circuits from a random graph and keeps
+    a bound on the independent sets. BaseGraph.exists_edges uses this deletion method, with a bound on the
+    cuts in place of the independent sets.
+- title: Some optimal inapproximability results
+  authors:
+  - Johan Håstad
+  id: https://doi.org/10.1145/502090.502098
+  type: paper
+  location: Theorem 6.5; Journal of the ACM 48 (2001), 798-859
+  relationship: adapts
+  author_endorsement: n/a
+  note: For 0 < eps < 1/8, NP-hardness of distinguishing satisfiable E3-CNF formulas from nonempty
+    formulas in which at most a 7/8 + eps fraction of the clauses can be satisfied. It is the cited
+    hypothesis HastadE3SAT of fw_gap_np_hard, fw_gap_np_hard_ge and doc_fw_encoding_gap_np_hard, used
+    with eps = 1/16. Lean does not prove it.
+- title: Factor widths and compositions of DOC maps
+  authors:
+  - Aabhas Gulati
+  - Ion Nechita
+  - Sang-Jun Park
+  id: https://arxiv.org/abs/2612.34631
+  type: paper
+  location: Section 3.2, Proposition 2.10, Theorem 5.8, Corollary 5.9, Lemma 5.11, Proposition 5.13 and
+    Section 6
+  relationship: adapts
+  author_endorsement: n/a
+  note: Theorem 5.8 and Corollary 5.9 give unbounded TCP width for entanglement-breaking compositions
+    of two bistochastic PPT DOC channels, with composite coherence matrices of unbounded factor width
+    and no encoding or complexity result. The written proof extends their Lemma 5.11 (a truncated
+    distance kernel on a high-girth graph) to any decay rate and degree, and its base graph uses Ramanujan
+    graphs as in their Proposition 5.13. Lean reworks the kernel for a weighted base graph
+    (BaseGraph/TreeKernel, exists_baseGraph) and does not use Proposition 5.13. By their Proposition 2.10
+    a DOC map is entanglement breaking exactly when its triple is a finite sum of atoms (TCP).
+    Growth.inTCP_of_isEntanglementBreaking proves the direction from entanglement breaking to atoms for
+    real triples in the symmetric convention, which gives W(d) <= d in linear_growth.
+    isEntanglementBreaking_of_inTCP proves the other direction for real triples, which encoding uses. InTCP and
+    tcpWidth count the union of the two supports of an atom, as their Section 3.2 does. Their Section 6
+    asks for the growth rate of the largest width in dimension d, for which Corollary 5.9 gives a lower
+    bound of order log d/log log d.
+- title: High Schmidt number in compositions of two PPT channels with diagonal orthogonal covariance
+  authors:
+  - Aabhas Gulati
+  - Ion Nechita
+  - Sang-Jun Park
+  id: https://hexagonmath.org/abs/2612.04934v2
+  type: paper
+  location: hexagon:2612.04934v2; Theorem A, Theorem B and the proof of Theorem 4.1
+  relationship: adapts
+  author_endorsement: n/a
+  note: Theorem A and Theorem B concern compositions that are not entanglement breaking and their Schmidt number.
+    The seed adapts their proof of Theorem 4.1, namely the routing of the edges by binary digits (four
+    tracks there, six here), the Laplacian of the strong edges, the lifted matrix with the cancellation
+    in the trace, the population entries t and 1/t, and the two seed triples. The Lean modules Lift, Seed
+    and Encode prove these steps for a weighted base graph.
+- title: The complexity of perfect quantum state classification
+  authors:
+  - Nathaniel Johnston
+  - Benjamin Lovitz
+  - Vincent Russo
+  - Jamie Sikora
+  id: https://arxiv.org/abs/2510.20789
+  type: paper
+  location: Theorem 21 and Section 6
+  relationship: background
+  author_endorsement: n/a
+  note: Theorem 21 proves NP-hardness of weak membership with inverse-polynomial precision in the set
+    of complex Hermitian matrices of trace at most 1 and factor width at most k, by an oracle reduction
+    from k-Clique. Section 6 decides this weak membership in polynomial time when k is a fixed constant.
+    Neither gives a many-one reduction with a constant multiplicative gap.
+- title: Randomized truncation of quantum states
+  authors:
+  - Aram W. Harrow
+  - Angus Lowe
+  - Freek Witteveen
+  id: https://arxiv.org/abs/2510.08518
+  type: paper
+  location: Proposition 3.1
+  relationship: background
+  author_endorsement: n/a
+  note: NP-completeness of weak membership in the set of complex density matrices that are convex mixtures
+    of projectors onto k-sparse unit vectors, with k part of the input, by a Turing
+    reduction from k-Clique; no constant multiplicative gap and no DOC channels.
+- title: The Factor Width Rank of a Matrix
+  authors:
+  - Nathaniel Johnston
+  - Shirin Moein
+  - Sarah Plosker
+  id: https://arxiv.org/abs/2405.11556
+  type: paper
+  location: Section 2.1
+  relationship: background
+  author_endorsement: n/a
+  note: "Factor-width-k rank of special matrices; Section 2.1 remarks that computing factor width seems
+    difficult in general, without a hardness proof. Published/alternate record: doi:10.1016/j.laa.2025.03.016."
+- title: The PPT² conjecture holds for all Choi-type maps
+  authors:
+  - Satvik Singh
+  - Ion Nechita
+  id: https://arxiv.org/abs/2011.03809
+  type: paper
+  location: Section 3, Theorem 4.5 and Conjecture 5.1
+  relationship: background
+  author_endorsement: n/a
+  note: 'Section 3 introduces PCP and TCP factor width, counting the intersection of the two supports of an
+    atom, where InTCP and tcpWidth count the union. Theorem 4.5: the composition of two (conjugate) diagonal
+    unitary covariant PPT maps is a pairwise completely positive pair of factor width at most two. Conjecture
+    5.1 (compositions of two PPT DOC maps are entanglement breaking) was disproved by Gulati, Nechita and Park.
+    Published/alternate record: doi:10.1007/s00023-022-01166-0.'
+- title: Envelope Comparison Matrices and PPT-Squared Separability Criteria for Diagonal-Orthogonal Covariant
+    Quantum Channels
+  authors:
+  - Tyler B. Hughes
+  id: https://doi.org/10.5281/zenodo.24790874
+  type: paper
+  location: Exact envelope characterization of TCP width at most two; Zenodo (2026)
+  relationship: background
+  author_endorsement: participated
+  note: An earlier preprint by the same author. A triple with a common diagonal whose DOC map is PPT has TCP
+    width at most two exactly when its envelope comparison matrix is positive semidefinite. It does not encode
+    a given matrix and has no hardness result.
+- title: Sharp bounds for perfect quantum state classification beyond antidistinguishability
+  authors:
+  - Nathaniel Johnston
+  - Benjamin Lovitz
+  - Vincent Russo
+  - Jamie Sikora
+  id: https://arxiv.org/abs/2609.17411
+  type: paper
+  location: Abstract
+  relationship: background
+  author_endorsement: n/a
+  note: Only the abstract was read. A Frobenius-norm sufficient condition and an entrywise l1 necessary
+    condition for k-learnability; tractable criteria, not hardness results.
+- title: On factor width and symmetric H-matrices
+  authors:
+  - Erik G. Boman
+  - Doron Chen
+  - Ojas Parekh
+  - Sivan Toledo
+  id: https://doi.org/10.1016/j.laa.2005.03.029
+  type: paper
+  location: Linear Algebra Appl. 405 (2005), 239-248 (Zbl 1098.15014)
+  relationship: background
+  author_endorsement: n/a
+  note: Only the abstract and the zbMATH review were read. Factor width at most two coincides with symmetric H-matrices
+    with nonnegative diagonal; bounds on factor width. No complexity result.
+- title: On the worst-case approximability of sparse PCA
+  authors:
+  - Siu On Chan
+  - Dimitris Papailiopoulos
+  - Aviad Rubinstein
+  id: https://arxiv.org/abs/1507.05950
+  type: paper
+  location: Abstract
+  relationship: background
+  author_endorsement: n/a
+  note: Only the abstract was read. For some constant eps > 0, NP-hardness of approximating the largest
+    value of a quadratic form on sparse unit vectors within a factor 1 - eps. It is not about the width of
+    a given matrix.
+- title: Diagonal unitary and orthogonal symmetries in quantum theory
+  authors:
+  - Satvik Singh
+  - Ion Nechita
+  id: https://doi.org/10.22331/q-2021-08-09-519
+  type: paper
+  location: Lemma 9.3 and Lemma 6.12; Quantum 5 (2021), 519; arXiv:2010.07898
+  relationship: adapts
+  author_endorsement: n/a
+  note: Lemma 9.3 is the composition rule of DOC maps for complex triples with a common diagonal. docMap_comp
+    proves this rule for all real triples, also without a common diagonal. Lemma 6.12 also states
+    that a DOC map is entanglement breaking exactly when its triple is TCP, which Gulati, Nechita and Park
+    recall as Proposition 2.10 of the paper on factor widths above.
+- title: Absolutely k-Incoherent Quantum States and Spectral Inequalities for Factor Width of a Matrix
+  authors:
+  - Nathaniel Johnston
+  - Shirin Moein
+  - Rajesh Pereira
+  - Sarah Plosker
+  id: https://arxiv.org/abs/2205.05110
+  type: paper
+  location: Abstract
+  relationship: background
+  author_endorsement: n/a
+  note: Only the abstract was read. Criteria for small factor width in terms of eigenvalues.
+- title: Toroidal-Core Certificates for PPT-Squared Diagonal Orthogonal Covariant Channels
+  authors:
+  - Samuel Márquez González
+  id: https://arxiv.org/abs/2609.32979
+  type: paper
+  location: Abstract
+  relationship: background
+  author_endorsement: n/a
+  note: Only the abstract was read. A sufficient condition for a composition of two DOC maps to be entanglement
+    breaking.
+- title: The composition of any two PPT channels is key breaking
+  authors:
+  - Siddhartha Das
+  - Stefan Bäuml
+  - Karol Horodecki
+  id: https://arxiv.org/abs/2612.02372
+  type: paper
+  location: Abstract
+  relationship: background
+  author_endorsement: n/a
+  note: Only the abstract was read. The secret-key capacity of a composition of two PPT channels is zero.
+- title: On approximations of the PSD cone by a polynomial number of smaller-sized PSD cones
+  authors:
+  - Dogyoon Song
+  - Pablo A. Parrilo
+  id: https://doi.org/10.1007/s10107-022-01795-7
+  type: paper
+  location: Mathematical Programming (2023)
+  relationship: background
+  author_endorsement: n/a
+  note: Only a search extract of the abstract was read. Approximation of the cone of positive semidefinite matrices
+    by smaller cones.
+- title: Subset Selection and the Cone of Factor-Width-k Matrices
+  authors:
+  - Walid Ben-Ameur
+  id: https://doi.org/10.1137/23M1549444
+  type: paper
+  location: SIAM Journal on Optimization (2024)
+  relationship: background
+  author_endorsement: n/a
+  note: Only the abstract was read. Approximations of the cone of matrices of factor width at most k, used in
+    subset selection.
+- title: On factor-width ranks
+  authors:
+  - Naomi Shaked-Monderer
+  id: https://doi.org/10.1016/j.laa.2026.09.011
+  type: paper
+  location: Linear Algebra and its Applications 752 (2027), 308-331
+  relationship: background
+  author_endorsement: n/a
+  note: Only the title and the publisher's record were read. By its title it concerns the number of summands
+    in decompositions of bounded factor width.
+- title: Carathéodory's theorem, separation of a point from a closed convex set, Dirichlet's theorem on
+    primes in arithmetic progressions and quadratic reciprocity
+  authors:
+  - Folklore
+  id: https://github.com/leanprover-community/mathlib4/tree/56a005855ea17e0b0958f73ec801ae140b0a1679
+  type: folklore
+  location: Mathlib v4.35.0; Mathlib/Analysis/Convex/Caratheodory.lean, Mathlib/Analysis/LocallyConvex/Separation.lean,
+    Mathlib/NumberTheory/PrimesCongruentOne.lean and Mathlib/NumberTheory/LegendreSymbol/QuadraticReciprocity.lean
+  relationship: adapts
+  note: Standard results used by the written proof. Lean uses their Mathlib versions (eq_pos_convex_span_of_mem_convexHull,
+    geometric_hahn_banach_closed_point, Nat.exists_prime_gt_modEq_one, ZMod.exists_sq_eq_prime_iff_of_mod_four_eq_one)
+    in ConeFacts.exists_few_of_sum (Carathéodory), exists_separating (separation) and BaseGraph.exists_lps_prime
+    (Dirichlet and quadratic reciprocity).
+    Gershgorin's theorem and the Tarski-Seidenberg theorem, also named by the written proof, are avoided.
+lean:
+  version: leanprover/lean4:v4.35.0
+  mathlib_version: v4.35.0
+  target: FactorWidthTwoPptChannelCompositions
+  challenge_file: Challenge.lean
+  solution_file: Solution.lean
+  comparator_config: comparator.json
+  verify_file: FactorWidthTwoPptChannelCompositions/Verify.lean
+  sanity_file: FactorWidthTwoPptChannelCompositions/Sanity.lean
+verification:
+  status: verified
+  compared_theorems: 6
+  exact_claims: 7
+  total_claims: 7
+  sorry_count: 0
+  native_decide_count: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  human_refereed: false
+  disclosure: Generated and checked by AI systems. No human mathematician has yet refereed the proof.
+related_formalizations:
+- title: Polynomial-time minimum cuts over all time with one capacity change
+  id: "https://mathdiscoveries.org/results/one-capacity-change-on-the-whole-time-axis"
+  relationship: adapts
+  note: "The modules Stack, Tree, Feasible and Arith (a calculus of polynomial-time functions over Mathlib's Turing machines) are adapted from the DynamicFlows package by the same author."
+- title: Pythagorean-pair window graphs have the homomorphism behaviour of their real-line ratio graphs
+  id: "Pythagorean-pair window graphs have the homomorphism behaviour of their real-line ratio graphs (not published)"
+  relationship: adapts
+  note: "The module Simulate (a Mathlib Turing machine that runs in polynomial time is a polynomial-time program of the calculus) is adapted from this package by the same author."
+- title: Envelope Comparison Matrices and PPT-Squared Separability Criteria for Diagonal-Orthogonal Covariant
+    Quantum Channels
+  id: doc-quantum-channels-envelope-ppt-squared
+  relationship: independent
+  note: A package by the same author that characterizes TCP width at most two for PPT triples. No code is
+    shared.
+status:
+  scope: All 6 compared statements. fw_gap_np_hard, fw_gap_np_hard_ge and doc_fw_encoding_gap_np_hard
+    assume HastadE3SAT; docMap_comp, encoding and linear_growth have no hypothesis.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+automation:
+  methods:
+  - method: agent
+    models: []
+    framework: Lean 4 and Mathlib
+    tool_setup: Lean checks the proofs and reports the axioms of the compared statements.
+    prompting_notes: The statements and the proofs were written from the source statement and its written
+      proof; one model wrote the Lean, split into parallel workstreams.
+  - method: agent
+    models: []
+    framework: AI systems (mathematical discovery and checking)
+    tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with Lean 4 kernel checking (archived lake build and Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders and verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission); individual AI model names, versions, and session logs are not included in this archive."
+    prompting_notes: The written proof is sources/proof.md.
+  - method: agent
+    models: []
+    framework: Lean 4 and Mathlib
+    tool_setup: Lean checks the proofs and reports the axioms of the compared statements.
+    prompting_notes: "The human author selected the problem scope, built and operated the automated workflow, and curated the published repository; automated AI systems carried out mathematical discovery, proof drafting, Lean 4 formalization, and statement-fidelity checks, while mechanical verification was performed by the Lean 4 kernel (archived lake build and Verify.lean axiom checks on the implementation library; Challenge.lean retains Palomar Comparator sorry placeholders, and verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission)."
+  spend_usd: not tracked
+  notes: AI systems handled mathematical discovery, proof drafting, the search for counterexamples, the
+    literature search and the Lean 4 formalization. The human author built and operated the automated
+    workflow and oversees release decisions. The Lean 4 kernel checked the library and Verify.lean reported
+    the axioms. Challenge.lean contains sorry placeholders for the comparator.
+fidelity:
+  divergences: NP and NP-hardness of promise problems are defined from Turing.TM2ComputableInPolyTime,
+    because Mathlib has no complexity classes. Numbers are coded in binary and rationals in lowest terms,
+    so the input size is the binary length of the data. Entanglement breaking is separability of the Choi
+    matrix. TCP width is the least width of a decomposition into atoms, counting the empty decomposition
+    as width zero, and infinite when there is none.
+    Theorem 6.5 of Håstad is a hypothesis with a citation. The written proof takes its base graph from
+    the Ramanujan graphs of Lubotzky, Phillips and Sarnak; Lean proves the existence of another base
+    graph, by the deletion method and a separation argument. The proof replaces the
+    Tarski-Seidenberg theorem by a search over rational
+    certificates in a fixed dimension, and the Frobenius distances of the written proof by entrywise bounds.
+    linear_growth is a corollary of encoding with the all-ones matrices. Its written proof is
+    sources/linear-growth.md. The largest TCP width in dimension d is the greatest element of compWidths d,
+    whose maps are PPT and need not preserve the trace.
+review:
+  status: unchecked
+  reviewers: []
+  notes: No human mathematician has yet refereed the proof.
+alignment:
+  namespace: FactorWidthTwoPptChannelCompositions
+  theorems:
+  - name: docMap_comp
+    informal: For every order d and all triples T = (A, B, C) and S = (D, E, F) of real d x d matrices,
+      the DOC map of the triple T.comp S (population AD, both coherences with the diagonal of AD, the
+      first with off-diagonal entries B_ij E_ij + C_ij F_ji and the second with off-diagonal entries B_ij
+      F_ij + C_ij E_ji) is the composition of the DOC map of T after the DOC map of S.
+  - name: encoding
+    informal: There is an integer m >=
+      3 such that for every n >= 1 and every real positive semidefinite n x n matrix X there are two real
+      DOC triples of order 2mn in the symmetric convention whose maps are quantum channels with positive
+      definite Choi matrices and positive definite partially transposed Choi matrices, whose composition
+      is entanglement breaking, whose coherence matrices (of both triples and of the composite triple)
+      have factor width at most m, and whose composite triple has TCP width w with fw(X) <= w <= max(m,
+      fw(X)), with w = fw(X) when fw(X) >= m. The theorem asserts only that such an m exists.
+  - name: linear_growth
+    informal: There is an integer m >= 3 with three properties. The encoding of encoding holds with this
+      m. For every k >= m there are two real DOC triples of order 2mk in the symmetric convention whose
+      maps are strictly PPT quantum channels, whose composition is entanglement breaking and has TCP width
+      exactly k, and whose composite coherence matrices have factor width at most m. For every d there is
+      a largest TCP width w of an entanglement-breaking composition of two PPT real DOC maps of order d;
+      it is a natural number with w <= d, and floor(d/(2m)) <= w if d >= 2m^2. The PPT maps in the last
+      property need not preserve the trace. The theorem asserts only that such an m exists.
+  - name: fw_gap_np_hard
+    informal: Assuming Theorem 6.5 of Håstad, it is NP-hard under polynomial-time many-one reductions
+      to distinguish fw(X) <= k from fw(X) > (1 + 1/256)k, for a rational matrix X and a natural number
+      k given in binary, under the promise that X is positive semidefinite.
+  - name: fw_gap_np_hard_ge
+    informal: Assuming Theorem 6.5 of Håstad, for every natural number kmin the problem of fw_gap_np_hard
+      stays NP-hard under the promise that X is positive semidefinite and k >= kmin.
+  - name: doc_fw_encoding_gap_np_hard
+    informal: 'Assuming Theorem 6.5 of Håstad, there is one integer m >= 3 with three properties: the encoding
+      of encoding with this m (without its last clause); the NP-hardness of fw_gap_np_hard; and NP-hardness
+      under polynomial-time many-one reductions of distinguishing TCP width at most k from TCP width greater
+      than (1 + 1/256)k for the composite triple of two triples of rational d x d matrices and a natural
+      number k, all given in binary, under the promise that both triples are real DOC triples in the symmetric
+      convention whose maps are strictly PPT quantum channels, their composition is entanglement breaking,
+      both composite coherence matrices have factor width at most m, and k >= m. The theorem asserts only
+      that such an m exists.'

@@ -1,0 +1,90 @@
+{
+  "inputs_sha256": {
+    "Challenge.lean": "61e5854f3aa70280da4e02bade859266c8db518eff571ec46ee027200ae8d6ab",
+    "lake-manifest.json": "5aef2710496fa5db1a2c20237f8478e0268f0b81cb9f66e90ed88ae5715cfd4e",
+    "lakefile.toml": "89d104363b84b0d3ce2bc060102a6712f5a0f05c9a71ec4f0dee46efa5973e3a",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "kind": "fidelity-packet-record",
+  "open_problems": [],
+  "packet_file_sha256": "a82ee6e3a650b855cee79fd9e2a2dea6412d1862641c0471199bc328ba41e66a",
+  "rec": {
+    "footguns": [
+      {
+        "declaration": "FactorWidthTwoPptChannelCompositions.HastadE3SAT",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "FactorWidthTwoPptChannelCompositions.doc_fw_encoding_gap_np_hard",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at ENNReal"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "FactorWidthTwoPptChannelCompositions.fw",
+        "details": [
+          "iInf"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "FactorWidthTwoPptChannelCompositions.fw_gap_np_hard",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at ENNReal"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "FactorWidthTwoPptChannelCompositions.fw_gap_np_hard_ge",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at ENNReal"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "FactorWidthTwoPptChannelCompositions.linear_growth",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "FactorWidthTwoPptChannelCompositions.tcpWidth",
+        "details": [
+          "iInf"
+        ],
+        "kind": "junk_value_api"
+      }
+    ],
+    "nonvacuity": {
+      "FactorWidthTwoPptChannelCompositions.docMap_comp": "∃ (d : ℕ) (T : FactorWidthTwoPptChannelCompositions.DOCTriple d) (S : FactorWidthTwoPptChannelCompositions.DOCTriple d), True",
+      "FactorWidthTwoPptChannelCompositions.doc_fw_encoding_gap_np_hard": "∃ (_ : FactorWidthTwoPptChannelCompositions.HastadE3SAT), True",
+      "FactorWidthTwoPptChannelCompositions.encoding": "True",
+      "FactorWidthTwoPptChannelCompositions.fw_gap_np_hard": "∃ (_ : FactorWidthTwoPptChannelCompositions.HastadE3SAT) (L : List Bool → Prop) (_ : FactorWidthTwoPptChannelCompositions.InNP (fun (x : List Bool) => x) L), True",
+      "FactorWidthTwoPptChannelCompositions.fw_gap_np_hard_ge": "∃ (_ : FactorWidthTwoPptChannelCompositions.HastadE3SAT) (kmin : ℕ) (L : List Bool → Prop) (_ : FactorWidthTwoPptChannelCompositions.InNP (fun (x : List Bool) => x) L), True",
+      "FactorWidthTwoPptChannelCompositions.linear_growth": "True"
+    },
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "FactorWidthTwoPptChannelCompositions.docMap_comp": "7ee4a478a09d9bf3e2163d0f6f9987ca46b2fad71abe8ece6b8f527b821360ff",
+      "FactorWidthTwoPptChannelCompositions.doc_fw_encoding_gap_np_hard": "0175be93b053d223e4c85248500817f79ae19a41606df2337ac508ec60bc76fa",
+      "FactorWidthTwoPptChannelCompositions.encoding": "50aed7efec92030b77dd1f6ba72ce60f8e86130f85c503282242f12d37ec2985",
+      "FactorWidthTwoPptChannelCompositions.fw_gap_np_hard": "d871bb2e851e7bb3f16e5d851de8b3e08e1369d7d3d381c51568f17bcd6d35fc",
+      "FactorWidthTwoPptChannelCompositions.fw_gap_np_hard_ge": "c469cb18e08f49233837f9fa19db319ff7bc456126fbf87ed4cd70d2943d65aa",
+      "FactorWidthTwoPptChannelCompositions.linear_growth": "3d4746c2bd403a91310db684ba0afbc63146eefb3d1cf7377315b0eaf26d66dc"
+    },
+    "status": "PASS"
+  },
+  "spec_file": "Challenge.lean",
+  "status": "PASS",
+  "target": "FactorWidthTwoPptChannelCompositions"
+}

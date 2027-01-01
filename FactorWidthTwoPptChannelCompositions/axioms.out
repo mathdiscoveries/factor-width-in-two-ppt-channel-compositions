@@ -1,0 +1,1790 @@
+'FactorWidthTwoPptChannelCompositions.Approx.abs_mul_sub_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Approx.admissible_mono' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Approx.admissible_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Approx.alpha_le_certVal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Approx.alpha_le_of_cert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Approx.exists_cand_certVal_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Approx.finMax_cast_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Approx.foldl_min_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Approx.getD_mem_of_mem_sectionsFn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Approx.getD_ofFn' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.Approx.le_finMax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Approx.le_foldl_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Approx.mem_intsUpTo' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Approx.ofFn_mem_sectionsFn' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Approx.polyTime_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Approx.polyTime_approxVal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Approx.polyTime_cands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Approx.polyTime_certVal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Approx.polyTime_finMax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Approx.polyTime_finSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Approx.polyTime_intsUpTo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Approx.polyTime_sectionsFn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Approx.quad_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Approx.re_quad_ofReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Approx.resid_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Approx.seedV_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Approx.seedVq_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Approx.sum_W_mul_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Approx.two_abs_W_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.ancW_rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.anc_eq_of_dep' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.bfsPar_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.dep_iterate' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.exists_bfsParent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.exists_lps_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.exists_upWalk' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.girth_of_logb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.isAnc_self' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.BaseGraph.length_eq_of_isPath_of_girth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.nearGraph_reach' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.nearGraph_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.nearGraph_walk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.posDef_one_add_smul_adj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.quadForm_treeKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.quad_witness_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.quad_witness_nonneg_of_ball' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.sum_children_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.sum_rootW_chain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.support_eq_cons_tail' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.BaseGraph.treeKernel_bfs_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.treeKernel_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.treeKernel_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.upSum_rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.witness_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.witness_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.witness_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Boundary.add_mem_supportCone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Boundary.admissible_of_subset_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Boundary.admissible_subset' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Boundary.diag_nonneg_of_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Boundary.eq_zero_of_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Boundary.exists_add_smul_one_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Boundary.exists_limit_functional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Boundary.mulVec_map_apply_im' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Boundary.mulVec_map_apply_re' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Boundary.norm_sq_mulVec_apply_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Boundary.one_mem_supportCone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Boundary.quad_add_smul_single' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Boundary.quad_nonneg_of_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Boundary.quad_single_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Boundary.re_quad_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Boundary.re_star_dotProduct_map_mulVec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Boundary.smul_mem_supportCone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Boundary.sq_mulVec_apply_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Boundary.sum_mem_supportCone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Boundary.support_single_add_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Boundary.trace_mul_vecMulVec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Boundary.trace_nonneg_of_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Boundary.vecMulVec_mem_supportCone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Boundary.zero_mem_supportCone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.Consts.hf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.Consts.mk.inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.Consts.mk.injEq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.Consts.mk.sizeOf_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.Good.C₁₁_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.Good.C₁₃_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.Good.C₆_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.Good.C₆_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.Good.c₀_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.Good.c₀_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.Good.enc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.Good.f_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.blk_inl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.blk_inr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.colSum_encA_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.copies_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.decode_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.decode_idxEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.encA_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.encD_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.encE_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.encL_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.encodingProps_T' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.fVec_encD_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.finalInner_A_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.finalInner_B_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.finalOuter_A_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.finalOuter_B_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.first_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.floor_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.gC_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.gap_of_not_inTCP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.idPair_props' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.invSqrtApprox_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.iterate_sqrtStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.le_num_toNat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.lt_vBound' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.mOf_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.m_le_mOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.mainInst_props' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.pQ_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.polyTime_a1C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.polyTime_a2C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.polyTime_ahC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.polyTime_alphaQ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.polyTime_b1C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.polyTime_b2C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.polyTime_cC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.polyTime_cMain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.polyTime_copies' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.polyTime_dQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.polyTime_decode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.polyTime_dhC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.polyTime_ehC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.polyTime_encDOCPair_mainInst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.polyTime_entA1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.polyTime_entA2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.polyTime_entB1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.polyTime_entB2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.polyTime_fAux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.polyTime_fC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.polyTime_fMain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.polyTime_finOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.polyTime_finSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.polyTime_gAux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.polyTime_gC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.polyTime_gMain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.polyTime_gpC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.polyTime_invSqrtApprox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.polyTime_lQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.polyTime_lhC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.polyTime_mOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.polyTime_mk_bigT' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.polyTime_mk_jOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.polyTime_mk_mOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.polyTime_mk_nOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.polyTime_mk_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.polyTime_nOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.polyTime_natSqrt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.polyTime_nuQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.polyTime_pQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.polyTime_rQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.polyTime_ratPow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.polyTime_ratZpow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.polyTime_sQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.polyTime_seedE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.polyTime_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.polyTime_tQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.polyTime_table2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.polyTime_tpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.polyTime_xQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.polyTime_yOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.second_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.sqrtStep_spec' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.sqrt_eq_iterate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.sum_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.toCode_blk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.toCode_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.toCode_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.toCode_inl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.toCode_inr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.triple_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.xbR_diag_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.xbR_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Channel.xbR_posSemidef' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ChoiFacts.choiR_entry_of_atoms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ChoiFacts.choiR_isHermitian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ChoiFacts.choiR_mixDelta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ChoiFacts.choiR_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ChoiFacts.choiR_posSemidef' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ChoiFacts.choiR_sub_posSemidef_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ChoiFacts.choi_deltaTriple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ChoiFacts.choi_docMap_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ChoiFacts.choi_ppt_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ChoiFacts.choi_sub_posSemidef_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ChoiFacts.diagonal_conj_docMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ChoiFacts.docMap_deltaTriple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ChoiFacts.docMap_diagonal_conj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ChoiFacts.docMap_mixDelta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ChoiFacts.dotProduct_mulVec_fin_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ChoiFacts.isEntanglementBreaking_of_atoms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ChoiFacts.isRealDOC_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ChoiFacts.mixDelta_isRealDOC' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ChoiFacts.partialTranspose_choi_deltaTriple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ChoiFacts.posDef_choi_mixDelta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ChoiFacts.posSemidef_map_ofReal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ChoiFacts.posSemidef_map_ofReal_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ChoiFacts.quad_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ChoiFacts.quad_choiR_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ChoiFacts.star_sg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ChoiFacts.sum_sg_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ChoiFacts.trace_docMap_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ChoiFacts.two_by_two_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ChoiFacts.two_by_two_of_posSemidef' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Cmd.brecOn.eq' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Cmd.computable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Cmd.finiteLab' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Cmd.loop.inj' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Cmd.loop.injEq' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.Cmd.loop.sizeOf_spec' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Cmd.pop.inj' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Cmd.pop.injEq' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.Cmd.pop.sizeOf_spec' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Cmd.push.inj' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Cmd.push.injEq' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.Cmd.push.sizeOf_spec' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Cmd.seq.inj' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Cmd.seq.injEq' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.Cmd.seq.sizeOf_spec' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Cmd.skip.sizeOf_spec' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.ConeFacts.GFW_of_fintype' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ConeFacts.GInTCP.coherence_mem_GFW' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ConeFacts.GInTCP.exists_atoms_population_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ConeFacts.GInTCP_of_fintype' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ConeFacts.add_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ConeFacts.atomVec_eq_zero_or_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ConeFacts.atomVec_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ConeFacts.atom_population_le_of_atoms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ConeFacts.card_filter_equiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ConeFacts.coherence_B_mem_GFW_of_atoms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ConeFacts.coherence_C_mem_GFW_of_atoms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ConeFacts.convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ConeFacts.entry_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ConeFacts.exists_few_of_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ConeFacts.exists_few_of_trace_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ConeFacts.finrank_triples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ConeFacts.gfw_diag_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ConeFacts.gfw_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ConeFacts.gfw_reindex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ConeFacts.gintcp_filter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ConeFacts.gintcp_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ConeFacts.gintcp_reindex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ConeFacts.iInf_le_coe_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ConeFacts.im_star_dotProduct_mulVec_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ConeFacts.ncard_setOf_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ConeFacts.norm_sqrt_mul_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ConeFacts.re_star_dotProduct_mulVec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ConeFacts.re_star_dotProduct_mulVec_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ConeFacts.smul_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ConeFacts.support_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ConeFacts.tcp_exists_few' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ConeFacts.trace_mul_vecMulVec_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ConeFacts.trace_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ConeFacts.trace_vecMulVec_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ConeFacts.transpose_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ConeFacts.vecMulVec_smul_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ConeFacts.zero_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.DOCPairInstance.mk.inj' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.DOCPairInstance.mk.injEq' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.DOCPairInstance.mk.sizeOf_spec' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.DOCTriple.mk.inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.DOCTriple.mk.injEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.DOCTriple.mk.sizeOf_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Does.again' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Does.mono' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Does.pop' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Does.push' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Does.seq' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Does.skip' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Does.stop' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.E3CNF.mk.inj' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.E3CNF.mk.injEq' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.E3CNF.mk.sizeOf_spec' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Encode.D_le_colTot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.D_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.E_diag_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.E_diag_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.GInTCP_real_atoms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.P_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.P_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.P_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.P_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.a_eq_zero'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.a_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.abs_le_one_of_psd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.blockEmb_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.blockForm_mem_GFW' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.card_idx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.colTot_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.col_le_colTot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.compCoh_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.comp_reindex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.encA_colSum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.encA_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.encD_colSum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.encD_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.encD_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.encE_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.encInner_ppt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.encL_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.encOuter_ppt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.encP_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.encR_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.encT_inTCP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.encV_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.encV_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.encV_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.encV_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.encodingProps_of' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.exists_cE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.exists_kappa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.exists_quad_margin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.finalInner_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.finalOuter_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.h_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.h_le_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.h_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.innerBase_colSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.innerBase_fst_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.innerBase_ppt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.innerBase_snd_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.mainAD_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.mainAD_pp_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.mainAD_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.mainA_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.mainD_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.mixCoh_inner_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.mixCoh_outer_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.mixCoh_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.mixDelta_reindex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.mixPop_props' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.mix_props' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.noise_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.noise_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.one_le_cZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.outerBase_colSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.outerBase_fst_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.outerBase_ppt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.outerBase_snd_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.pop_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.posSemidef_congr_add_diag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.posSemidef_sub_single' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.psd_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.sdd_mem_GFW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.seedV_sub_E_posSemidef' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.sq_le_zpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.sq_zpow_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.sum_erase_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.sum_ite_and_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.sum_ite_and_eq'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.sx_mul_sy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.sx_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.sx_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.sy_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.sy_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.two_abs_le_of_posSemidef' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.zpow_a_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Encode.zpow_h_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Extract.admissible_crop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Extract.admissible_crop_insert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Extract.admissible_iff_cycles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Extract.admissible_mono' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Extract.admissible_of_products' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Extract.admissible_singleton' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.Extract.cropv_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Extract.encCone_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Extract.exists_potential_iff_cycles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Extract.exists_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Extract.final_arith' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Extract.gram_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Extract.mem_FW_of_vMain_mem_encCone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Extract.mem_simplePaths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Extract.mulVec_map_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Extract.norm_crop_gram_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Extract.norm_crop_mul_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Extract.norm_sq_le_of_gram' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Extract.norm_weighted_sum_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Extract.one_le_wNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Extract.pathSum_append_cons' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.Extract.pathSum_cons_cons' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Extract.pathSum_le_of_potential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Extract.pathSum_nil' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Extract.pathSum_singleton' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Extract.quad_dualL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Extract.re_quad_dualL_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Extract.re_star_dot_mulVec_nonneg_of_sparse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Extract.round_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Extract.sum_W_vMain_diag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Extract.sum_W_vMain_off' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Extract.sum_ite_eq_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Extract.sum_mulVec_mul_star' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Extract.sum_star_dot_mulVec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Extract.supportCone_add_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Extract.supportCone_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Extract.supportCone_sum_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Extract.supportCone_vecMulVec_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Extract.supportCone_zero_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Extract.term_le_of_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Extract.trace_dualL_mul_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Extract.trace_dualL_mul_vMain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Extract.trace_mul_vecMulVec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Extract.vMain_mem_encCone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Extract.vMain_mem_encCone_max' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Extract.vMain_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.FWInstance.mk.inj' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.FWInstance.mk.injEq' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.FWInstance.mk.sizeOf_spec' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.FW_eq_GFW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.GFW.posSemidef' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.GFW_add_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.GFW_diag_congr_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.GFW_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.GFW_eq_supportCone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.GFW_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.GFW_of_posSemidef' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.GFW_of_posSemidef_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.GFW_reindex_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.GFW_smul_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.GFW_smul_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.GFW_sum_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.GFW_vecMulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.GFW_zero_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.GInTCP.eq_zero_of_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.GInTCP.exists_few' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.GInTCP_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.GInTCP_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.GInTCP_filter_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.GInTCP_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.GInTCP_reindex_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.GInTCP_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.GInTCP_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.abs_pMat_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.abs_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.cRow_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.card_extraCoords_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.card_filter_le_of_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.card_fin_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.card_idxSet_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.card_supp_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.clauseRow_pairIdx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.clause_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.clause_est' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.colR_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.coordIdx_lt' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.coordKind_cases' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.Gap.coordKind_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.coordSgn_cases' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.Gap.diffVec_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.dot_pMat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.dot_pMat_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.dot_pMat_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.dot_tMat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.double_sum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.dummy_mem_idxSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.exists_dot_pMat_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.exists_fMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.fVec_clause' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.fVec_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.fVec_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.g_mem_idxSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.getD_flatMap_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.inner_qMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.kind_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.lemma41a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.lemma41b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.lemma41c' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.lemmaB1a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.lemmaB1b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.lemmaB1b_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.lemmaB1b_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.lemmaB1b_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.lemmaB1c' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.lemmaB1c_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.lemmaB1d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.lemmaB2_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.lemmaB2_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.length_filter_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.length_filter_range_eq_countP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.length_flatMap_const' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.Gap.length_litCopies'' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.Gap.length_litCopies_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.length_litList'' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.Gap.litCopies_eq' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Gap.litCopies_getD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.litList_eq' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.Gap.litList_getD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.litNo_copies'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.litNo_of_no'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.litSat_congr' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.litSat_iff' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.litSat_litCopies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.litSat_litList' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.litSatisfiable_copies'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.litSatisfiable_of_satisfiable'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.muSet_bddBelow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.muSet_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.noSign_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.no_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.norm_qMap_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.pMat_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.pairIdx_fst_lt4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.pairIdx_g' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.pairIdx_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.pairIdx_priv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.pairIdx_slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.pair_coords' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.pair_est' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.priv_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.priv_mem_idxSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.qMap_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.qMap_fMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.rowDot_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.rowDot_self_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.rowVal_kind0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.rowVal_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.sgnR_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.sgnR_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.sgnR_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.sign_est' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.slotSgn_cases' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.Gap.slot_mem_idxSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.sum_clauseRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.sum_coords' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.sum_ite_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.sum_pairs_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.sum_range_mul_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.sum_range_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.sum_rowVal_clause' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.sum_rowVal_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.tMat_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.trace_tMat_yMat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.yEntry_diag'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.yEntry_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.yEntry_zero_zero'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.yMat_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.yMat_decomp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.yMat_mem_GFW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.yMat_no'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.yMat_posSemidef'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.yMat_real_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.yMat_yes'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.yesSign_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.yesSign_clause' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.yesVec_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.LawfulEnc.inj' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Growth.allOnes_posSemidef' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Growth.compWidths_nonempty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Growth.exists_isGreatest_compWidths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Growth.fw_allOnes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Growth.growth_of_encoding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Growth.inTCP_of_isEntanglementBreaking' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Growth.inTCP_of_padTriple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Growth.inTCP_padTriple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Growth.isRealDOC_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Growth.le_of_mem_compWidths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Growth.padTriple_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Growth.padTriple_comp_isEntanglementBreaking' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Growth.padTriple_isChannel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Growth.padTriple_isPPT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Growth.padTriple_isRealDOC' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Growth.pad_isSymm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Growth.pad_ll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Growth.pad_lr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Growth.pad_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Growth.pad_posSemidef' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Growth.pad_rl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Growth.pad_rr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Growth.tcpWidth_le_of_isEntanglementBreaking' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Growth.tcpWidth_le_padTriple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.a.inj' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.a.injEq' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.a.sizeOf_spec' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.abs_add_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.adj_of_weak' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.adj_symm' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.b.inj' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.b.injEq' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.b.sizeOf_spec' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.c.inj' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.c.injEq' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.c.sizeOf_spec' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.coh_eq_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.coh_map_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.coh_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.coh_ne_zero_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.coh_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.coh_self_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.coh_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.eq_of_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.eq_of_lap_form_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.eq_root_of_strong' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.exists_posDef' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.exists_strong' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.f.inj' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.f.injEq' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.f.sizeOf_spec' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.fib_eq_of_strong' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.form_R0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.keyLt_succ_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.lap_form_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.lt_asymm' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.lt_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.not_adj_self' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.not_strong_self' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.not_weak_self' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.one_le_sdeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.order1' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.order3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.root.inj' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.root.injEq' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.root.sizeOf_spec' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.strong_symm' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.sum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.sum_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.sum_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.trace_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.track_lt' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.two_mul_lap_form' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.weak_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.weak_symm' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.Lift.TrackData.abs_expo_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lift.TrackData.adj_symm' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Lift.TrackData.card_image_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lift.TrackData.card_image_track_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lift.TrackData.expo_anti' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lift.TrackData.expo_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lift.TrackData.fwd_not_mem' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Lift.TrackData.lt_asymm' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Lift.TrackData.lt_irrefl' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Lift.TrackData.lt_total' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Lift.TrackData.lt_track' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Lift.TrackData.mk.inj' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Lift.TrackData.mk.injEq' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.Lift.TrackData.mk.sizeOf_spec' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Lift.TrackData.neg_one_le_tab' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lift.TrackData.no_common' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Lift.TrackData.not_adj_self' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Lift.TrackData.not_cycle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lift.TrackData.not_fwd_fwd' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Lift.TrackData.order1' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Lift.TrackData.order3' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Lift.TrackData.tab_attained' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lift.TrackData.tab_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lift.TrackData.tab_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lift.TrackData.track_lt' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Lift.exists_nat_add_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lift.exists_preSeed_of_edges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lift.fibreSum_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lift.form_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lift.preSeed_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lits.copiesOf_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lits.encE3CNF_eq' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lits.fwInst_of_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lits.fwInst_of_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lits.gap_arith' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lits.gap_of_no' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lits.iterate_litStep' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lits.length_litList'' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lits.length_litsCode' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lits.lt_varBound' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lits.parseLits_encE3CNF' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lits.polyTime_clauseVarCoef' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lits.polyTime_coordIdx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lits.polyTime_coordKind' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lits.polyTime_coordSgn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lits.polyTime_copiesOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lits.polyTime_encFW_fwInst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lits.polyTime_litStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lits.polyTime_pairClauseDot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lits.polyTime_parseLits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lits.polyTime_rowDot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lits.polyTime_slotSgn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lits.polyTime_slotVar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lits.polyTime_sum_range_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lits.polyTime_yEntryAux' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.and' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.any' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.beq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.bodd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.comp'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.computable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.cond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.const'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.contains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.decide_and' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.decide_coe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.decide_coe_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.decide_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.decide_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.decide_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.decide_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.decide_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.decide_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.decide_not' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.decide_or' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.den' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.div2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.divMod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.does_foldBody' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.does_foldLoop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.enc'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.finiteCases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.flatMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.flatten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.foldl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.foldl_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.foldl_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.foldl_of_prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.foldr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.fst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.gcd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.getD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.getElem?' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.head?' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.headD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.id'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.intCast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.int_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.int_decide_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.int_decide_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.int_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.int_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.int_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.int_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.int_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.int_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.isEmpty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.isNone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.isSome' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.ite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.iterate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.iterate_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.iterate_of_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.listCase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.mkRat'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.mk_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.mk_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.mk_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.mk_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.mk_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.mk_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.mk_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.mk_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.natAbs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.natCode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.natSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.nat_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.nat_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.not' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.num' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.ofBits'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.ofDigits'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.ofFinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.ofSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.of_enc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.of_enc_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.optionCase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.optionGetD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.optionMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.or' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.range_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.ratCastInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.ratCastNat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.ratCode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.rat_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.rat_decide_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.rat_decide_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.rat_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.rat_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.rat_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.rat_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.rat_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.rat_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.rat_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.recode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.replicate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.replicate_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.signBit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.size_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.size_le₂' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.snd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.some'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.subFold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.take' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.toList' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.toNat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.treeCode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.treeHead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.treeIsNil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.treeTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.two_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.unaryUnits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.units' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.val'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.word_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.xor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.zip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.zipIdx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PolyTime.zipWith' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Positive.colSum_encA_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Positive.colSum_pos_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Positive.encA_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Positive.encA_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Positive.encD_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Positive.encD_self_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Positive.encR_cond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Positive.encR_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Positive.fVec_pos_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Positive.seed_D_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Positive.seed_D_self_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Positive.seed_P_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Positive.seed_a_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PreSeed.E_posDef' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PreSeed.E_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PreSeed.H_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PreSeed.H_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PreSeed.H_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PreSeed.a_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PreSeed.a_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PreSeed.a_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PreSeed.h_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PreSeed.h_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PreSeed.mk.inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PreSeed.mk.injEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PreSeed.mk.sizeOf_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PreSeed.three_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PreSeed.δ_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.PreSeed.δ_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Reads.pair' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.Run.brecOn' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Run.length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Run.steps' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.DOCPairInstance_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.DOCPairInstance_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.DOCTriple_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.DOCTriple_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.E3CNF_neg' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Sanity.E3CNF_pos' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Sanity.FWInstance_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.FWInstance_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.FW_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.FW_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.InNP.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.choi_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.choi_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.compWidths_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.compWidths_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.comp_coherence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.comp_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.comp_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.docMap_comp_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.docMap_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.docMap_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.docMap_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.doc_fw_encoding_gap_np_hard_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.encDOCPair_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.encDOCPair_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.encE3CNF_neg' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.encE3CNF_pos' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.encFW_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.encFW_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.encoding_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.first_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.first_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.fw_gap_np_hard_ge_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.fw_gap_np_hard_ge_promise_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.fw_gap_np_hard_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.fw_gap_np_hard_promise_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.fw_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.fw_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.fw_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.hastadE3SAT_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.hastadE3SAT_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.inNP_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.inNP_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.inNP_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.inTCP_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.inTCP_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.isChannel_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.isChannel_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.isEntanglementBreaking_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.isEntanglementBreaking_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.isPPT_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.isPPT_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.isPPT_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.isRealDOC_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.isRealDOC_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.isStrictPPT_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.isStrictPPT_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.lpsRamanujan_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.lpsRamanujan_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.q₀_not_le' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.q₀_mod' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.Sanity.linear_growth_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.matCode_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.matCode_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.natCode_neg' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.natCode_pos' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.numSat_neg' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.numSat_pos' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.pairCode_neg' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Sanity.pairCode_pos' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Sanity.partialTranspose_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.partialTranspose_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.promiseNPHard_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.promiseNPHard_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.promise_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.promise_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.ratCode_neg' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.ratCode_pos' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.satisfiable_neg' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.Sanity.satisfiable_pos' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.second_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.second_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.tcpWidth_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.tcpWidth_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Sanity.tcpWidth_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Seed.E_posDef' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Seed.E_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Seed.Q_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Seed.W1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Seed.W2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Seed.W3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Seed.W4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Seed.W_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Seed.a_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Seed.a_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Seed.a_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Seed.h_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Seed.h_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Seed.mk.inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Seed.mk.injEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Seed.mk.sizeOf_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Seed.three_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Seed.α_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Seed.δ_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Seed.δ_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Shrinks.pair' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.StackFam.mk.inj' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.StackFam.mk.injEq' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.StackFam.mk.sizeOf_spec' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.TheoremA.enat_le_of_forall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.TheoremA.exists_entry_ball' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Tree.brecOn.eq' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Tree.code_inj' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.Tree.cons.inj' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Tree.cons.injEq' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.Tree.cons.sizeOf_spec' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Tree.length_code' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Tree.nil.sizeOf_spec' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Tree.size_pos' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Unary.length_units' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.Unary.mk.inj' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.Unary.mk.injEq' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.Unary.mk.sizeOf_spec' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.addStep_total' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.choi_posSemidef_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.code_bool' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.docMap_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.docMap_comp_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.doc_fw_encoding_gap_np_hard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.does_drop0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.does_dumpWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.does_dup0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.does_emit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.does_loadWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.does_move0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.does_move1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.does_note' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.does_pushAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.does_pushBit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.does_readBit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.does_scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.does_scanStep_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.does_scanStep_nil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.does_scan_loop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.does_xfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.enc_cons' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.enc_nil' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.enc_pair' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.enc_val' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.encode_constants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.encoding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.encoding_of_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.eval_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.exists_alphaApprox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.exists_baseGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.exists_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.exists_lawfulEnc' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.exists_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.exists_seed_of_preSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.exists_separating' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.exists_size_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.extraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.finite_pushed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.foldl_addStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.foldl_eqStep' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.foldl_subStep_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.foldl_subStep_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.foldr_divStep' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.foldr_push' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.fw_gap_np_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.fw_gap_np_hard_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.fw_gap_np_hard_ge_proof' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.fw_le_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.gcdStep_iterate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.haltList_stk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.inTCP_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.initList_stk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.instLawfulEncBool' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.instLawfulEncFin' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.instLawfulEncInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.instLawfulEncList' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.instLawfulEncNat' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.instLawfulEncOption' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.instLawfulEncProd' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.instLawfulEncRat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.instLawfulEncSubtype' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.instLawfulEncTree' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.instLawfulEncUnary' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.instLawfulEncUnit' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.isClosed_GFW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.isClosed_supportCone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.isEntanglementBreaking_of_inTCP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.iterate_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.iterate_none' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.lead_replicate' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.length_le_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.length_litCopies' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.length_litList' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.linear_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.litNo_copies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.litNo_of_no' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.litSatisfiable_copies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.litSatisfiable_of_satisfiable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.q₀_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.paper_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.explicit_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.lt_two_pow_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.map_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.marked_append' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.marked_cons' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.marked_nil' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.matCode_eq' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.mixDelta_props' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.nat_lt_two_pow_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.ofBits_bits' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.only_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.partialTranspose_choi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.polyTime_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.polyTime_labels'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.polyTime_lead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.polyTime_litCopies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.polyTime_matCode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.polyTime_natP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.polyTime_of_computable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.polyTime_pairP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.polyTime_ratP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.polyTime_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.polyTime_runStmt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.polyTime_setStack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.polyTime_stack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.polyTime_stackTrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.polyTime_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.polyTime_totalStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.polyTime_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.polyTime_yEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.promiseNPHard_of_lits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.re_gram_mem_GFW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.reads_natP' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.reads_ratP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.setStack_of_ne' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.setStack_self' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.shrinks_natP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.shrinks_ratP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.size_add_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.size_add_le_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.size_append' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.size_bit_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.size_bool' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.size_cons' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.size_def' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.size_div2_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.size_drop_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.size_fin' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.size_int' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.size_int_add_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.size_int_mul_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.size_int_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.size_list_le' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.size_mem' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.size_mul_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.size_nat' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.size_nat_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.size_nat_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.size_nil' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.size_none' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.size_pair' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.size_pos' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.size_prod' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.size_rat' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.size_reverse' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.size_setStack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.size_some' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.size_stacks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.size_stepAux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.size_sublist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.size_tail_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.size_take_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.size_totalStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.size_unary' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.size_unit' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.size_val' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.size_word' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.sk_side' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.sk_three' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.sk_two' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.st_one' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.st_three' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.st_two' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.st_zero' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.stackTrees_setStack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.stepAux_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.subStep_total' depends on axioms: [propext, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.tcpWidth_le_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.tcp_gap_np_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.totalStep_halted' does not depend on any axioms
+'FactorWidthTwoPptChannelCompositions.totalStep_iterate' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.totalStep_of_halts' depends on axioms: [propext]
+'FactorWidthTwoPptChannelCompositions.trace_docMap_of_colSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.trace_mul_nonneg_of_GFW' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.update_sk_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.update_sk_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.update_sk_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.update_st_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.update_st_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.update_st_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.update_st_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.yEntry_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.yEntry_zero_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.yMat_no' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.yMat_posSemidef' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.yMat_yes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.residual_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.gamma_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.gamma_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.gamma_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.scale_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.least_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.mu_eq_gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.mu_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.psd_iff_gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.classified_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.cost_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.cost_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.maskedGamma_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.residual_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.best_sign_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.best_sign_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.deletion_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.reduced_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.reduced_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.reduced_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.reduced_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.yes_of_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.critical_masks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.support_to_trial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.trial_to_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.enumeration_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.zero_budget_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.enumeration_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.floor_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.Normal.bilinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.Normal.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.Normal.gram_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.Normal.gram_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.Normal.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.Normal.inverse_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.Normal.group_clauses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.Normal.unit_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.Normal.clause_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.Normal.active_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.Normal.active_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.Normal.one_deletion_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Gap.Normal.active_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Extract.cross_exclusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Extract.crop_allowed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.sgn_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.sum_cube_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.sum_mul_signed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.sum_signed_pow_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.abs_cut_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.le_cut_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.abs_cut_add_cut_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.cut_mul_cut_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.exists_signs_of_mem_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.exists_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.weightMatrix_form' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.isClosed_formCone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.form_combo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.convex_formCone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.isCompact_probVec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.convex_probVec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.single_mem_probVec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.exists_weights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.exists_rat_weights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.card_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.sum_card_chains' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.sum_exp_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.card_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.sum_card_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.exists_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.exists_choice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FactorWidthTwoPptChannelCompositions.BaseGraph.exists_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorWidthTwoPptChannelCompositions.Lift.Pt.weakWt_eq' depends on axioms: [propext]

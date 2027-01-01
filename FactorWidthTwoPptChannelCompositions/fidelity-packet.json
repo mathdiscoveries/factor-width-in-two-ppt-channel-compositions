@@ -1,0 +1,568 @@
+{
+  "definitions": [
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "d",
+              "type": "ℕ"
+            },
+            {
+              "binder": "explicit",
+              "name": "A₁",
+              "type": "Matrix (Fin d) (Fin d) ℚ"
+            },
+            {
+              "binder": "explicit",
+              "name": "B₁",
+              "type": "Matrix (Fin d) (Fin d) ℚ"
+            },
+            {
+              "binder": "explicit",
+              "name": "C₁",
+              "type": "Matrix (Fin d) (Fin d) ℚ"
+            },
+            {
+              "binder": "explicit",
+              "name": "A₂",
+              "type": "Matrix (Fin d) (Fin d) ℚ"
+            },
+            {
+              "binder": "explicit",
+              "name": "B₂",
+              "type": "Matrix (Fin d) (Fin d) ℚ"
+            },
+            {
+              "binder": "explicit",
+              "name": "C₂",
+              "type": "Matrix (Fin d) (Fin d) ℚ"
+            },
+            {
+              "binder": "explicit",
+              "name": "k",
+              "type": "ℕ"
+            }
+          ],
+          "name": "FactorWidthTwoPptChannelCompositions.DOCPairInstance.mk",
+          "type": "(d : ℕ) →\n  Matrix (Fin d) (Fin d) ℚ →\n    Matrix (Fin d) (Fin d) ℚ →\n      Matrix (Fin d) (Fin d) ℚ →\n        Matrix (Fin d) (Fin d) ℚ →\n          Matrix (Fin d) (Fin d) ℚ → Matrix (Fin d) (Fin d) ℚ → ℕ → FactorWidthTwoPptChannelCompositions.DOCPairInstance"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "d",
+          "projection": "FactorWidthTwoPptChannelCompositions.DOCPairInstance.d",
+          "type": "ℕ"
+        },
+        {
+          "binder": "explicit",
+          "name": "A₁",
+          "projection": "FactorWidthTwoPptChannelCompositions.DOCPairInstance.A₁",
+          "type": "Matrix (Fin d) (Fin d) ℚ"
+        },
+        {
+          "binder": "explicit",
+          "name": "B₁",
+          "projection": "FactorWidthTwoPptChannelCompositions.DOCPairInstance.B₁",
+          "type": "Matrix (Fin d) (Fin d) ℚ"
+        },
+        {
+          "binder": "explicit",
+          "name": "C₁",
+          "projection": "FactorWidthTwoPptChannelCompositions.DOCPairInstance.C₁",
+          "type": "Matrix (Fin d) (Fin d) ℚ"
+        },
+        {
+          "binder": "explicit",
+          "name": "A₂",
+          "projection": "FactorWidthTwoPptChannelCompositions.DOCPairInstance.A₂",
+          "type": "Matrix (Fin d) (Fin d) ℚ"
+        },
+        {
+          "binder": "explicit",
+          "name": "B₂",
+          "projection": "FactorWidthTwoPptChannelCompositions.DOCPairInstance.B₂",
+          "type": "Matrix (Fin d) (Fin d) ℚ"
+        },
+        {
+          "binder": "explicit",
+          "name": "C₂",
+          "projection": "FactorWidthTwoPptChannelCompositions.DOCPairInstance.C₂",
+          "type": "Matrix (Fin d) (Fin d) ℚ"
+        },
+        {
+          "binder": "explicit",
+          "name": "k",
+          "projection": "FactorWidthTwoPptChannelCompositions.DOCPairInstance.k",
+          "type": "ℕ"
+        }
+      ],
+      "kind": "structure",
+      "name": "FactorWidthTwoPptChannelCompositions.DOCPairInstance",
+      "type": "Type"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℕ∞"
+      ],
+      "kind": "def",
+      "name": "FactorWidthTwoPptChannelCompositions.DOCPairInstance.Promise",
+      "type": "ℕ → FactorWidthTwoPptChannelCompositions.DOCPairInstance → Prop",
+      "value": "fun (m : ℕ) (I : FactorWidthTwoPptChannelCompositions.DOCPairInstance) =>\n  I.first.IsRealDOC ∧\n    I.second.IsRealDOC ∧\n      FactorWidthTwoPptChannelCompositions.IsChannel (FactorWidthTwoPptChannelCompositions.docMap I.first) ∧\n        FactorWidthTwoPptChannelCompositions.IsChannel (FactorWidthTwoPptChannelCompositions.docMap I.second) ∧\n          FactorWidthTwoPptChannelCompositions.IsStrictPPT (FactorWidthTwoPptChannelCompositions.docMap I.first) ∧\n            FactorWidthTwoPptChannelCompositions.IsStrictPPT (FactorWidthTwoPptChannelCompositions.docMap I.second) ∧\n              FactorWidthTwoPptChannelCompositions.IsEntanglementBreaking\n                  (FactorWidthTwoPptChannelCompositions.docMap I.first ∘\n                    FactorWidthTwoPptChannelCompositions.docMap I.second) ∧\n                FactorWidthTwoPptChannelCompositions.fw (I.first.comp I.second).B ≤ ↑m ∧\n                  FactorWidthTwoPptChannelCompositions.fw (I.first.comp I.second).C ≤ ↑m ∧ m ≤ I.k",
+      "value_typed": "fun (m : ℕ) (I : FactorWidthTwoPptChannelCompositions.DOCPairInstance) =>\n  I.first.IsRealDOC ∧\n    I.second.IsRealDOC ∧\n      FactorWidthTwoPptChannelCompositions.IsChannel (FactorWidthTwoPptChannelCompositions.docMap I.first) ∧\n        FactorWidthTwoPptChannelCompositions.IsChannel (FactorWidthTwoPptChannelCompositions.docMap I.second) ∧\n          FactorWidthTwoPptChannelCompositions.IsStrictPPT (FactorWidthTwoPptChannelCompositions.docMap I.first) ∧\n            FactorWidthTwoPptChannelCompositions.IsStrictPPT (FactorWidthTwoPptChannelCompositions.docMap I.second) ∧\n              FactorWidthTwoPptChannelCompositions.IsEntanglementBreaking\n                  (FactorWidthTwoPptChannelCompositions.docMap I.first ∘\n                    FactorWidthTwoPptChannelCompositions.docMap I.second) ∧\n                FactorWidthTwoPptChannelCompositions.fw (I.first.comp I.second).B ≤ (↑m : ℕ∞) ∧\n                  FactorWidthTwoPptChannelCompositions.fw (I.first.comp I.second).C ≤ (↑m : ℕ∞) ∧ m ≤ I.k"
+    },
+    {
+      "cast_targets": [
+        "Rat.cast : ℚ → ℝ"
+      ],
+      "kind": "def",
+      "name": "FactorWidthTwoPptChannelCompositions.DOCPairInstance.first",
+      "type": "(I : FactorWidthTwoPptChannelCompositions.DOCPairInstance) → FactorWidthTwoPptChannelCompositions.DOCTriple I.d",
+      "value": "fun (I : FactorWidthTwoPptChannelCompositions.DOCPairInstance) =>\n  { A := I.A₁.map Rat.cast, B := I.B₁.map Rat.cast, C := I.C₁.map Rat.cast }"
+    },
+    {
+      "cast_targets": [
+        "Rat.cast : ℚ → ℝ"
+      ],
+      "kind": "def",
+      "name": "FactorWidthTwoPptChannelCompositions.DOCPairInstance.second",
+      "type": "(I : FactorWidthTwoPptChannelCompositions.DOCPairInstance) → FactorWidthTwoPptChannelCompositions.DOCTriple I.d",
+      "value": "fun (I : FactorWidthTwoPptChannelCompositions.DOCPairInstance) =>\n  { A := I.A₂.map Rat.cast, B := I.B₂.map Rat.cast, C := I.C₂.map Rat.cast }"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "A",
+              "type": "Matrix (Fin d) (Fin d) ℝ"
+            },
+            {
+              "binder": "explicit",
+              "name": "B",
+              "type": "Matrix (Fin d) (Fin d) ℝ"
+            },
+            {
+              "binder": "explicit",
+              "name": "C",
+              "type": "Matrix (Fin d) (Fin d) ℝ"
+            }
+          ],
+          "name": "FactorWidthTwoPptChannelCompositions.DOCTriple.mk",
+          "type": "{d : ℕ} →\n  Matrix (Fin d) (Fin d) ℝ →\n    Matrix (Fin d) (Fin d) ℝ → Matrix (Fin d) (Fin d) ℝ → FactorWidthTwoPptChannelCompositions.DOCTriple d"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "A",
+          "projection": "FactorWidthTwoPptChannelCompositions.DOCTriple.A",
+          "type": "Matrix (Fin d) (Fin d) ℝ"
+        },
+        {
+          "binder": "explicit",
+          "name": "B",
+          "projection": "FactorWidthTwoPptChannelCompositions.DOCTriple.B",
+          "type": "Matrix (Fin d) (Fin d) ℝ"
+        },
+        {
+          "binder": "explicit",
+          "name": "C",
+          "projection": "FactorWidthTwoPptChannelCompositions.DOCTriple.C",
+          "type": "Matrix (Fin d) (Fin d) ℝ"
+        }
+      ],
+      "kind": "structure",
+      "name": "FactorWidthTwoPptChannelCompositions.DOCTriple",
+      "type": "ℕ → Type"
+    },
+    {
+      "kind": "def",
+      "name": "FactorWidthTwoPptChannelCompositions.DOCTriple.IsRealDOC",
+      "type": "{d : ℕ} → FactorWidthTwoPptChannelCompositions.DOCTriple d → Prop",
+      "value": "fun {d : ℕ} (T : FactorWidthTwoPptChannelCompositions.DOCTriple d) =>\n  T.B.IsSymm ∧ T.C.IsSymm ∧ ∀ (i : Fin d), T.B i i = T.A i i ∧ T.C i i = T.A i i"
+    },
+    {
+      "kind": "def",
+      "name": "FactorWidthTwoPptChannelCompositions.DOCTriple.comp",
+      "type": "{d : ℕ} →\n  FactorWidthTwoPptChannelCompositions.DOCTriple d →\n    FactorWidthTwoPptChannelCompositions.DOCTriple d → FactorWidthTwoPptChannelCompositions.DOCTriple d",
+      "value": "fun {d : ℕ} (T S : FactorWidthTwoPptChannelCompositions.DOCTriple d) =>\n  { A := T.A * S.A,\n    B := Matrix.of fun (i j : Fin d) => if i = j then (T.A * S.A) i i else T.B i j * S.B i j + T.C i j * S.C j i,\n    C := Matrix.of fun (i j : Fin d) => if i = j then (T.A * S.A) i i else T.B i j * S.C i j + T.C i j * S.B j i }",
+      "value_typed": "fun {d : ℕ} (T S : FactorWidthTwoPptChannelCompositions.DOCTriple d) =>\n  { A := T.A * S.A,\n    B :=\n      (Matrix.of : (Fin d → Fin d → ℝ) → Matrix (Fin d) (Fin d) ℝ) fun (i j : Fin d) =>\n        if i = j then (T.A * S.A) i i else T.B i j * S.B i j + T.C i j * S.C j i,\n    C :=\n      (Matrix.of : (Fin d → Fin d → ℝ) → Matrix (Fin d) (Fin d) ℝ) fun (i j : Fin d) =>\n        if i = j then (T.A * S.A) i i else T.B i j * S.C i j + T.C i j * S.B j i }"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "vars",
+              "type": "ℕ"
+            },
+            {
+              "binder": "explicit",
+              "name": "clauses",
+              "type": "List (Fin 3 → Fin vars × Bool)"
+            }
+          ],
+          "name": "FactorWidthTwoPptChannelCompositions.E3CNF.mk",
+          "type": "(vars : ℕ) → List (Fin 3 → Fin vars × Bool) → FactorWidthTwoPptChannelCompositions.E3CNF"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "vars",
+          "projection": "FactorWidthTwoPptChannelCompositions.E3CNF.vars",
+          "type": "ℕ"
+        },
+        {
+          "binder": "explicit",
+          "name": "clauses",
+          "projection": "FactorWidthTwoPptChannelCompositions.E3CNF.clauses",
+          "type": "List (Fin 3 → Fin vars × Bool)"
+        }
+      ],
+      "kind": "structure",
+      "name": "FactorWidthTwoPptChannelCompositions.E3CNF",
+      "type": "Type"
+    },
+    {
+      "kind": "def",
+      "name": "FactorWidthTwoPptChannelCompositions.E3CNF.Satisfiable",
+      "type": "FactorWidthTwoPptChannelCompositions.E3CNF → Prop",
+      "value": "fun (φ : FactorWidthTwoPptChannelCompositions.E3CNF) =>\n  ∃ (σ : Fin φ.vars → Bool), ∀ c ∈ φ.clauses, ∃ (r : Fin 3), σ (c r).1 = (c r).2"
+    },
+    {
+      "kind": "def",
+      "name": "FactorWidthTwoPptChannelCompositions.E3CNF.numSat",
+      "type": "(φ : FactorWidthTwoPptChannelCompositions.E3CNF) → (Fin φ.vars → Bool) → ℕ",
+      "value": "fun (φ : FactorWidthTwoPptChannelCompositions.E3CNF) (σ : Fin φ.vars → Bool) =>\n  List.countP (fun (c : Fin 3 → Fin φ.vars × Bool) => decide (∃ (r : Fin 3), σ (c r).1 = (c r).2)) φ.clauses"
+    },
+    {
+      "kind": "def",
+      "name": "FactorWidthTwoPptChannelCompositions.FW",
+      "type": "(n : ℕ) → ℕ → Set (Matrix (Fin n) (Fin n) ℝ)",
+      "value": "fun (n k : ℕ) =>\n  {X : Matrix (Fin n) (Fin n) ℝ |\n    ∃ (r : ℕ) (v : Fin r → Fin n → ℝ),\n      (∀ (s : Fin r), {i : Fin n | v s i ≠ 0}.card ≤ k) ∧ X = ∑ s : Fin r, Matrix.vecMulVec (v s) (v s)}"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "n",
+              "type": "ℕ"
+            },
+            {
+              "binder": "explicit",
+              "name": "X",
+              "type": "Matrix (Fin n) (Fin n) ℚ"
+            },
+            {
+              "binder": "explicit",
+              "name": "k",
+              "type": "ℕ"
+            }
+          ],
+          "name": "FactorWidthTwoPptChannelCompositions.FWInstance.mk",
+          "type": "(n : ℕ) → Matrix (Fin n) (Fin n) ℚ → ℕ → FactorWidthTwoPptChannelCompositions.FWInstance"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "n",
+          "projection": "FactorWidthTwoPptChannelCompositions.FWInstance.n",
+          "type": "ℕ"
+        },
+        {
+          "binder": "explicit",
+          "name": "X",
+          "projection": "FactorWidthTwoPptChannelCompositions.FWInstance.X",
+          "type": "Matrix (Fin n) (Fin n) ℚ"
+        },
+        {
+          "binder": "explicit",
+          "name": "k",
+          "projection": "FactorWidthTwoPptChannelCompositions.FWInstance.k",
+          "type": "ℕ"
+        }
+      ],
+      "kind": "structure",
+      "name": "FactorWidthTwoPptChannelCompositions.FWInstance",
+      "type": "Type"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "equations": [
+        {
+          "cast_targets": [
+            "Nat.cast : ℕ → ℝ"
+          ],
+          "name": "FactorWidthTwoPptChannelCompositions.HastadE3SAT.eq_1",
+          "statement": "FactorWidthTwoPptChannelCompositions.HastadE3SAT = ∀ (ε : ℝ), 0 < ε → ε < 1 / 8 → FactorWidthTwoPptChannelCompositions.PromiseNPHard FactorWidthTwoPptChannelCompositions.encE3CNF FactorWidthTwoPptChannelCompositions.E3CNF.Satisfiable (fun (φ : FactorWidthTwoPptChannelCompositions.E3CNF) => φ.clauses ≠ [] ∧ ∀ (σ : Fin φ.vars → Bool), (↑(φ.numSat σ) : ℝ) ≤ (7 / 8 + ε) * (↑φ.clauses.length : ℝ)) fun (x : FactorWidthTwoPptChannelCompositions.E3CNF) => True"
+        }
+      ],
+      "kind": "def",
+      "name": "FactorWidthTwoPptChannelCompositions.HastadE3SAT",
+      "type": "Prop",
+      "value": "∀ (ε : ℝ),\n  0 < ε →\n    ε < 1 / 8 →\n      FactorWidthTwoPptChannelCompositions.PromiseNPHard FactorWidthTwoPptChannelCompositions.encE3CNF\n        FactorWidthTwoPptChannelCompositions.E3CNF.Satisfiable\n        (fun (φ : FactorWidthTwoPptChannelCompositions.E3CNF) =>\n          φ.clauses ≠ [] ∧ ∀ (σ : Fin φ.vars → Bool), ↑(φ.numSat σ) ≤ (7 / 8 + ε) * ↑φ.clauses.length)\n        fun (x : FactorWidthTwoPptChannelCompositions.E3CNF) => True",
+      "value_typed": "∀ (ε : ℝ),\n  0 < ε →\n    ε < 1 / 8 →\n      FactorWidthTwoPptChannelCompositions.PromiseNPHard FactorWidthTwoPptChannelCompositions.encE3CNF\n        FactorWidthTwoPptChannelCompositions.E3CNF.Satisfiable\n        (fun (φ : FactorWidthTwoPptChannelCompositions.E3CNF) =>\n          φ.clauses ≠ [] ∧ ∀ (σ : Fin φ.vars → Bool), (↑(φ.numSat σ) : ℝ) ≤ (7 / 8 + ε) * (↑φ.clauses.length : ℝ))\n        fun (x : FactorWidthTwoPptChannelCompositions.E3CNF) => True"
+    },
+    {
+      "kind": "def",
+      "name": "FactorWidthTwoPptChannelCompositions.InNP",
+      "type": "{α : Type} → (α → List Bool) → (α → Prop) → Prop",
+      "value": "fun {α : Type} (enc : α → List Bool) (P : α → Prop) =>\n  ∃ (p : Polynomial ℕ) (V : α × List Bool → Bool),\n    Nonempty\n        (Turing.TM2ComputableInPolyTime\n          (fun (a : α × List Bool) => FactorWidthTwoPptChannelCompositions.pairCode (enc a.1) a.2)\n          Computability.encodeBool V) ∧\n      ∀ (a : α), P a ↔ ∃ (c : List Bool), c.length ≤ Polynomial.eval (enc a).length p ∧ V (a, c) = true"
+    },
+    {
+      "kind": "def",
+      "name": "FactorWidthTwoPptChannelCompositions.InTCP",
+      "type": "{d : ℕ} → ℕ → FactorWidthTwoPptChannelCompositions.DOCTriple d → Prop",
+      "value": "fun {d : ℕ} (k : ℕ) (T : FactorWidthTwoPptChannelCompositions.DOCTriple d) =>\n  ∃ (r : ℕ) (x : Fin r → Fin d → ℂ) (y : Fin r → Fin d → ℂ),\n    (∀ (s : Fin r), {i : Fin d | x s i ≠ 0 ∨ y s i ≠ 0}.card ≤ k) ∧\n      (∀ (i j : Fin d), T.A i j = ∑ s : Fin r, ‖x s i‖ ^ 2 * ‖y s j‖ ^ 2) ∧\n        (∀ (i j : Fin d), ↑(T.B i j) = ∑ s : Fin r, x s i * y s i * star (x s j * y s j)) ∧\n          ∀ (i j : Fin d), ↑(T.C i j) = ∑ s : Fin r, x s i * star (y s i) * star (x s j * star (y s j))",
+      "value_typed": "fun {d : ℕ} (k : ℕ) (T : FactorWidthTwoPptChannelCompositions.DOCTriple d) =>\n  ∃ (r : ℕ) (x : Fin r → Fin d → ℂ) (y : Fin r → Fin d → ℂ),\n    (∀ (s : Fin r), {i : Fin d | x s i ≠ 0 ∨ y s i ≠ 0}.card ≤ k) ∧\n      (∀ (i j : Fin d), T.A i j = ∑ s : Fin r, ‖x s i‖ ^ 2 * ‖y s j‖ ^ 2) ∧\n        (∀ (i j : Fin d), (↑(T.B i j) : ℂ) = ∑ s : Fin r, x s i * y s i * star (x s j * y s j)) ∧\n          ∀ (i j : Fin d), (↑(T.C i j) : ℂ) = ∑ s : Fin r, x s i * star (y s i) * star (x s j * star (y s j))"
+    },
+    {
+      "kind": "def",
+      "name": "FactorWidthTwoPptChannelCompositions.IsChannel",
+      "type": "{d : ℕ} → (Matrix (Fin d) (Fin d) ℂ → Matrix (Fin d) (Fin d) ℂ) → Prop",
+      "value": "fun {d : ℕ} (Φ : Matrix (Fin d) (Fin d) ℂ → Matrix (Fin d) (Fin d) ℂ) =>\n  (FactorWidthTwoPptChannelCompositions.choi Φ).PosSemidef ∧ ∀ (Y : Matrix (Fin d) (Fin d) ℂ), (Φ Y).trace = Y.trace"
+    },
+    {
+      "kind": "def",
+      "name": "FactorWidthTwoPptChannelCompositions.IsEntanglementBreaking",
+      "type": "{d : ℕ} → (Matrix (Fin d) (Fin d) ℂ → Matrix (Fin d) (Fin d) ℂ) → Prop",
+      "value": "fun {d : ℕ} (Φ : Matrix (Fin d) (Fin d) ℂ → Matrix (Fin d) (Fin d) ℂ) =>\n  ∃ (r : ℕ) (u : Fin r → Fin d → ℂ) (v : Fin r → Fin d → ℂ),\n    FactorWidthTwoPptChannelCompositions.choi Φ =\n      ∑ s : Fin r,\n        Matrix.vecMulVec (fun (p : Fin d × Fin d) => u s p.1 * v s p.2)\n          (star fun (p : Fin d × Fin d) => u s p.1 * v s p.2)"
+    },
+    {
+      "kind": "def",
+      "name": "FactorWidthTwoPptChannelCompositions.IsPPT",
+      "type": "{d : ℕ} → (Matrix (Fin d) (Fin d) ℂ → Matrix (Fin d) (Fin d) ℂ) → Prop",
+      "value": "fun {d : ℕ} (Φ : Matrix (Fin d) (Fin d) ℂ → Matrix (Fin d) (Fin d) ℂ) =>\n  (FactorWidthTwoPptChannelCompositions.choi Φ).PosSemidef ∧\n    (FactorWidthTwoPptChannelCompositions.partialTranspose (FactorWidthTwoPptChannelCompositions.choi Φ)).PosSemidef"
+    },
+    {
+      "kind": "def",
+      "name": "FactorWidthTwoPptChannelCompositions.IsStrictPPT",
+      "type": "{d : ℕ} → (Matrix (Fin d) (Fin d) ℂ → Matrix (Fin d) (Fin d) ℂ) → Prop",
+      "value": "fun {d : ℕ} (Φ : Matrix (Fin d) (Fin d) ℂ → Matrix (Fin d) (Fin d) ℂ) =>\n  (FactorWidthTwoPptChannelCompositions.choi Φ).PosDef ∧\n    (FactorWidthTwoPptChannelCompositions.partialTranspose (FactorWidthTwoPptChannelCompositions.choi Φ)).PosDef"
+    },
+    {
+      "kind": "def",
+      "name": "FactorWidthTwoPptChannelCompositions.PromiseNPHard",
+      "type": "{α : Type} → (α → List Bool) → (α → Prop) → (α → Prop) → (α → Prop) → Prop",
+      "value": "fun {α : Type} (enc : α → List Bool) (Yes No Promise : α → Prop) =>\n  ∀ (L : List Bool → Prop),\n    FactorWidthTwoPptChannelCompositions.InNP (fun (x : List Bool) => x) L →\n      ∃ (f : List Bool → α),\n        Nonempty (Turing.TM2ComputableInPolyTime (fun (x : List Bool) => x) enc f) ∧\n          ∀ (x : List Bool), Promise (f x) ∧ (L x → Yes (f x)) ∧ (¬L x → No (f x))"
+    },
+    {
+      "kind": "def",
+      "name": "FactorWidthTwoPptChannelCompositions.choi",
+      "type": "{d : ℕ} → (Matrix (Fin d) (Fin d) ℂ → Matrix (Fin d) (Fin d) ℂ) → Matrix (Fin d × Fin d) (Fin d × Fin d) ℂ",
+      "value": "fun {d : ℕ} (Φ : Matrix (Fin d) (Fin d) ℂ → Matrix (Fin d) (Fin d) ℂ) =>\n  Matrix.of fun (p q : Fin d × Fin d) => Φ (Matrix.single p.1 q.1 1) p.2 q.2",
+      "value_typed": "fun {d : ℕ} (Φ : Matrix (Fin d) (Fin d) ℂ → Matrix (Fin d) (Fin d) ℂ) =>\n  (Matrix.of : (Fin d × Fin d → Fin d × Fin d → ℂ) → Matrix (Fin d × Fin d) (Fin d × Fin d) ℂ)\n    fun (p q : Fin d × Fin d) => Φ (Matrix.single p.1 q.1 1) p.2 q.2"
+    },
+    {
+      "kind": "def",
+      "name": "FactorWidthTwoPptChannelCompositions.compWidths",
+      "type": "ℕ → Set ℕ∞",
+      "value": "fun (d : ℕ) =>\n  {w : ℕ∞ |\n    ∃ (T₁ : FactorWidthTwoPptChannelCompositions.DOCTriple d) (T₂ : FactorWidthTwoPptChannelCompositions.DOCTriple d),\n      T₁.IsRealDOC ∧\n        T₂.IsRealDOC ∧\n          FactorWidthTwoPptChannelCompositions.IsPPT (FactorWidthTwoPptChannelCompositions.docMap T₁) ∧\n            FactorWidthTwoPptChannelCompositions.IsPPT (FactorWidthTwoPptChannelCompositions.docMap T₂) ∧\n              FactorWidthTwoPptChannelCompositions.IsEntanglementBreaking\n                  (FactorWidthTwoPptChannelCompositions.docMap T₁ ∘ FactorWidthTwoPptChannelCompositions.docMap T₂) ∧\n                FactorWidthTwoPptChannelCompositions.tcpWidth (T₁.comp T₂) = w}"
+    },
+    {
+      "kind": "def",
+      "name": "FactorWidthTwoPptChannelCompositions.docMap",
+      "type": "{d : ℕ} → FactorWidthTwoPptChannelCompositions.DOCTriple d → Matrix (Fin d) (Fin d) ℂ → Matrix (Fin d) (Fin d) ℂ",
+      "value": "fun {d : ℕ} (T : FactorWidthTwoPptChannelCompositions.DOCTriple d) (Y : Matrix (Fin d) (Fin d) ℂ) =>\n  Matrix.of fun (i j : Fin d) =>\n    if i = j then ∑ k : Fin d, ↑(T.A i k) * Y k k else ↑(T.B i j) * Y i j + ↑(T.C i j) * Y j i",
+      "value_typed": "fun {d : ℕ} (T : FactorWidthTwoPptChannelCompositions.DOCTriple d) (Y : Matrix (Fin d) (Fin d) ℂ) =>\n  (Matrix.of : (Fin d → Fin d → ℂ) → Matrix (Fin d) (Fin d) ℂ) fun (i j : Fin d) =>\n    if i = j then ∑ k : Fin d, (↑(T.A i k) : ℂ) * Y k k else (↑(T.B i j) : ℂ) * Y i j + (↑(T.C i j) : ℂ) * Y j i"
+    },
+    {
+      "kind": "def",
+      "name": "FactorWidthTwoPptChannelCompositions.encDOCPair",
+      "type": "FactorWidthTwoPptChannelCompositions.DOCPairInstance → List Bool",
+      "value": "fun (I : FactorWidthTwoPptChannelCompositions.DOCPairInstance) =>\n  FactorWidthTwoPptChannelCompositions.natCode I.d ++ FactorWidthTwoPptChannelCompositions.matCode I.A₁ ++\n              FactorWidthTwoPptChannelCompositions.matCode I.B₁ ++\n            FactorWidthTwoPptChannelCompositions.matCode I.C₁ ++\n          FactorWidthTwoPptChannelCompositions.matCode I.A₂ ++\n        FactorWidthTwoPptChannelCompositions.matCode I.B₂ ++\n      FactorWidthTwoPptChannelCompositions.matCode I.C₂ ++\n    FactorWidthTwoPptChannelCompositions.natCode I.k"
+    },
+    {
+      "kind": "def",
+      "name": "FactorWidthTwoPptChannelCompositions.encE3CNF",
+      "type": "FactorWidthTwoPptChannelCompositions.E3CNF → List Bool",
+      "value": "fun (φ : FactorWidthTwoPptChannelCompositions.E3CNF) =>\n  FactorWidthTwoPptChannelCompositions.natCode φ.vars ++\n      FactorWidthTwoPptChannelCompositions.natCode φ.clauses.length ++\n    List.flatMap\n      (fun (c : Fin 3 → Fin φ.vars × Bool) =>\n        List.flatMap (fun (r : Fin 3) => FactorWidthTwoPptChannelCompositions.natCode ↑(c r).1 ++ [(c r).2])\n          (List.finRange 3))\n      φ.clauses",
+      "value_typed": "fun (φ : FactorWidthTwoPptChannelCompositions.E3CNF) =>\n  FactorWidthTwoPptChannelCompositions.natCode φ.vars ++\n      FactorWidthTwoPptChannelCompositions.natCode φ.clauses.length ++\n    List.flatMap\n      (fun (c : Fin 3 → Fin φ.vars × Bool) =>\n        List.flatMap (fun (r : Fin 3) => FactorWidthTwoPptChannelCompositions.natCode (↑(c r).1 : ℕ) ++ [(c r).2])\n          (List.finRange 3))\n      φ.clauses"
+    },
+    {
+      "kind": "def",
+      "name": "FactorWidthTwoPptChannelCompositions.encFW",
+      "type": "FactorWidthTwoPptChannelCompositions.FWInstance → List Bool",
+      "value": "fun (I : FactorWidthTwoPptChannelCompositions.FWInstance) =>\n  FactorWidthTwoPptChannelCompositions.natCode I.n ++ FactorWidthTwoPptChannelCompositions.matCode I.X ++\n    FactorWidthTwoPptChannelCompositions.natCode I.k"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℕ∞"
+      ],
+      "kind": "def",
+      "name": "FactorWidthTwoPptChannelCompositions.fw",
+      "type": "{n : ℕ} → Matrix (Fin n) (Fin n) ℝ → ℕ∞",
+      "value": "fun {n : ℕ} (X : Matrix (Fin n) (Fin n) ℝ) => ⨅ (k : ℕ), ⨅ (_ : X ∈ FactorWidthTwoPptChannelCompositions.FW n k), ↑k",
+      "value_typed": "fun {n : ℕ} (X : Matrix (Fin n) (Fin n) ℝ) =>\n  ⨅ (k : ℕ), ⨅ (_ : X ∈ FactorWidthTwoPptChannelCompositions.FW n k), (↑k : ℕ∞)"
+    },
+    {
+      "kind": "def",
+      "name": "FactorWidthTwoPptChannelCompositions.matCode",
+      "type": "{n : ℕ} → Matrix (Fin n) (Fin n) ℚ → List Bool",
+      "value": "fun {n : ℕ} (X : Matrix (Fin n) (Fin n) ℚ) =>\n  List.flatMap\n    (fun (i : Fin n) =>\n      List.flatMap (fun (j : Fin n) => FactorWidthTwoPptChannelCompositions.ratCode (X i j)) (List.finRange n))\n    (List.finRange n)"
+    },
+    {
+      "kind": "def",
+      "name": "FactorWidthTwoPptChannelCompositions.natCode",
+      "type": "ℕ → List Bool",
+      "value": "fun (n : ℕ) => List.replicate n.bits.length true ++ false :: n.bits"
+    },
+    {
+      "kind": "def",
+      "name": "FactorWidthTwoPptChannelCompositions.pairCode",
+      "type": "List Bool → List Bool → List Bool",
+      "value": "fun (x c : List Bool) => List.flatMap (fun (b : Bool) => [true, b]) x ++ false :: c"
+    },
+    {
+      "kind": "def",
+      "name": "FactorWidthTwoPptChannelCompositions.partialTranspose",
+      "type": "{d : ℕ} → Matrix (Fin d × Fin d) (Fin d × Fin d) ℂ → Matrix (Fin d × Fin d) (Fin d × Fin d) ℂ",
+      "value": "fun {d : ℕ} (J : Matrix (Fin d × Fin d) (Fin d × Fin d) ℂ) =>\n  Matrix.of fun (p q : Fin d × Fin d) => J (p.1, q.2) (q.1, p.2)",
+      "value_typed": "fun {d : ℕ} (J : Matrix (Fin d × Fin d) (Fin d × Fin d) ℂ) =>\n  (Matrix.of : (Fin d × Fin d → Fin d × Fin d → ℂ) → Matrix (Fin d × Fin d) (Fin d × Fin d) ℂ)\n    fun (p q : Fin d × Fin d) => J (p.1, q.2) (q.1, p.2)"
+    },
+    {
+      "kind": "def",
+      "name": "FactorWidthTwoPptChannelCompositions.ratCode",
+      "type": "ℚ → List Bool",
+      "value": "fun (q : ℚ) =>\n  decide (q.num < 0) ::\n    (FactorWidthTwoPptChannelCompositions.natCode q.num.natAbs ++ FactorWidthTwoPptChannelCompositions.natCode q.den)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℕ∞"
+      ],
+      "kind": "def",
+      "name": "FactorWidthTwoPptChannelCompositions.tcpWidth",
+      "type": "{d : ℕ} → FactorWidthTwoPptChannelCompositions.DOCTriple d → ℕ∞",
+      "value": "fun {d : ℕ} (T : FactorWidthTwoPptChannelCompositions.DOCTriple d) =>\n  ⨅ (k : ℕ), ⨅ (_ : FactorWidthTwoPptChannelCompositions.InTCP k T), ↑k",
+      "value_typed": "fun {d : ℕ} (T : FactorWidthTwoPptChannelCompositions.DOCTriple d) =>\n  ⨅ (k : ℕ), ⨅ (_ : FactorWidthTwoPptChannelCompositions.InTCP k T), (↑k : ℕ∞)"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "FactorWidthTwoPptChannelCompositions.HastadE3SAT",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "FactorWidthTwoPptChannelCompositions.doc_fw_encoding_gap_np_hard",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at ENNReal"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "FactorWidthTwoPptChannelCompositions.fw",
+      "details": [
+        "iInf"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "FactorWidthTwoPptChannelCompositions.fw_gap_np_hard",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at ENNReal"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "FactorWidthTwoPptChannelCompositions.fw_gap_np_hard_ge",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at ENNReal"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "FactorWidthTwoPptChannelCompositions.linear_growth",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "FactorWidthTwoPptChannelCompositions.tcpWidth",
+      "details": [
+        "iInf"
+      ],
+      "kind": "junk_value_api"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "FactorWidthTwoPptChannelCompositions.docMap_comp",
+      "statement": "∀ {d : ℕ} (T S : FactorWidthTwoPptChannelCompositions.DOCTriple d), FactorWidthTwoPptChannelCompositions.docMap (T.comp S) = FactorWidthTwoPptChannelCompositions.docMap T ∘ FactorWidthTwoPptChannelCompositions.docMap S",
+      "statement_sha256": "7ee4a478a09d9bf3e2163d0f6f9987ca46b2fad71abe8ece6b8f527b821360ff"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ENNReal",
+        "Nat.cast : ℕ → ℕ∞",
+        "Rat.cast : ℚ → ℝ"
+      ],
+      "name": "FactorWidthTwoPptChannelCompositions.doc_fw_encoding_gap_np_hard",
+      "statement": "FactorWidthTwoPptChannelCompositions.HastadE3SAT → ∃ (m : ℕ), 3 ≤ m ∧ (∀ (n : ℕ), 1 ≤ n → ∀ (X : Matrix (Fin n) (Fin n) ℝ), X.PosSemidef → ∃ (T₁ : FactorWidthTwoPptChannelCompositions.DOCTriple (2 * m * n)) (T₂ : FactorWidthTwoPptChannelCompositions.DOCTriple (2 * m * n)), T₁.IsRealDOC ∧ T₂.IsRealDOC ∧ FactorWidthTwoPptChannelCompositions.IsChannel (FactorWidthTwoPptChannelCompositions.docMap T₁) ∧ FactorWidthTwoPptChannelCompositions.IsChannel (FactorWidthTwoPptChannelCompositions.docMap T₂) ∧ FactorWidthTwoPptChannelCompositions.IsStrictPPT (FactorWidthTwoPptChannelCompositions.docMap T₁) ∧ FactorWidthTwoPptChannelCompositions.IsStrictPPT (FactorWidthTwoPptChannelCompositions.docMap T₂) ∧ FactorWidthTwoPptChannelCompositions.IsEntanglementBreaking (FactorWidthTwoPptChannelCompositions.docMap T₁ ∘ FactorWidthTwoPptChannelCompositions.docMap T₂) ∧ FactorWidthTwoPptChannelCompositions.fw T₁.B ≤ ↑m ∧ FactorWidthTwoPptChannelCompositions.fw T₁.C ≤ ↑m ∧ FactorWidthTwoPptChannelCompositions.fw T₂.B ≤ ↑m ∧ FactorWidthTwoPptChannelCompositions.fw T₂.C ≤ ↑m ∧ FactorWidthTwoPptChannelCompositions.fw (T₁.comp T₂).B ≤ ↑m ∧ FactorWidthTwoPptChannelCompositions.fw (T₁.comp T₂).C ≤ ↑m ∧ FactorWidthTwoPptChannelCompositions.fw X ≤ FactorWidthTwoPptChannelCompositions.tcpWidth (T₁.comp T₂) ∧ FactorWidthTwoPptChannelCompositions.tcpWidth (T₁.comp T₂) ≤ max (↑m) (FactorWidthTwoPptChannelCompositions.fw X)) ∧ (FactorWidthTwoPptChannelCompositions.PromiseNPHard FactorWidthTwoPptChannelCompositions.encFW (fun (I : FactorWidthTwoPptChannelCompositions.FWInstance) => FactorWidthTwoPptChannelCompositions.fw (I.X.map Rat.cast) ≤ ↑I.k) (fun (I : FactorWidthTwoPptChannelCompositions.FWInstance) => (1 + 1 / 256) * ↑I.k < ↑(FactorWidthTwoPptChannelCompositions.fw (I.X.map Rat.cast))) fun (I : FactorWidthTwoPptChannelCompositions.FWInstance) => (I.X.map Rat.cast).PosSemidef) ∧ FactorWidthTwoPptChannelCompositions.PromiseNPHard FactorWidthTwoPptChannelCompositions.encDOCPair (fun (I : FactorWidthTwoPptChannelCompositions.DOCPairInstance) => FactorWidthTwoPptChannelCompositions.tcpWidth (I.first.comp I.second) ≤ ↑I.k) (fun (I : FactorWidthTwoPptChannelCompositions.DOCPairInstance) => (1 + 1 / 256) * ↑I.k < ↑(FactorWidthTwoPptChannelCompositions.tcpWidth (I.first.comp I.second))) (FactorWidthTwoPptChannelCompositions.DOCPairInstance.Promise m)",
+      "statement_sha256": "0175be93b053d223e4c85248500817f79ae19a41606df2337ac508ec60bc76fa",
+      "statement_typed": "FactorWidthTwoPptChannelCompositions.HastadE3SAT → ∃ (m : ℕ), 3 ≤ m ∧ (∀ (n : ℕ), 1 ≤ n → ∀ (X : Matrix (Fin n) (Fin n) ℝ), X.PosSemidef → ∃ (T₁ : FactorWidthTwoPptChannelCompositions.DOCTriple (2 * m * n)) (T₂ : FactorWidthTwoPptChannelCompositions.DOCTriple (2 * m * n)), T₁.IsRealDOC ∧ T₂.IsRealDOC ∧ FactorWidthTwoPptChannelCompositions.IsChannel (FactorWidthTwoPptChannelCompositions.docMap T₁) ∧ FactorWidthTwoPptChannelCompositions.IsChannel (FactorWidthTwoPptChannelCompositions.docMap T₂) ∧ FactorWidthTwoPptChannelCompositions.IsStrictPPT (FactorWidthTwoPptChannelCompositions.docMap T₁) ∧ FactorWidthTwoPptChannelCompositions.IsStrictPPT (FactorWidthTwoPptChannelCompositions.docMap T₂) ∧ FactorWidthTwoPptChannelCompositions.IsEntanglementBreaking (FactorWidthTwoPptChannelCompositions.docMap T₁ ∘ FactorWidthTwoPptChannelCompositions.docMap T₂) ∧ FactorWidthTwoPptChannelCompositions.fw T₁.B ≤ (↑m : ℕ∞) ∧ FactorWidthTwoPptChannelCompositions.fw T₁.C ≤ (↑m : ℕ∞) ∧ FactorWidthTwoPptChannelCompositions.fw T₂.B ≤ (↑m : ℕ∞) ∧ FactorWidthTwoPptChannelCompositions.fw T₂.C ≤ (↑m : ℕ∞) ∧ FactorWidthTwoPptChannelCompositions.fw (T₁.comp T₂).B ≤ (↑m : ℕ∞) ∧ FactorWidthTwoPptChannelCompositions.fw (T₁.comp T₂).C ≤ (↑m : ℕ∞) ∧ FactorWidthTwoPptChannelCompositions.fw X ≤ FactorWidthTwoPptChannelCompositions.tcpWidth (T₁.comp T₂) ∧ FactorWidthTwoPptChannelCompositions.tcpWidth (T₁.comp T₂) ≤ max (↑m : ℕ∞) (FactorWidthTwoPptChannelCompositions.fw X)) ∧ (FactorWidthTwoPptChannelCompositions.PromiseNPHard FactorWidthTwoPptChannelCompositions.encFW (fun (I : FactorWidthTwoPptChannelCompositions.FWInstance) => FactorWidthTwoPptChannelCompositions.fw (I.X.map Rat.cast) ≤ (↑I.k : ℕ∞)) (fun (I : FactorWidthTwoPptChannelCompositions.FWInstance) => (1 + 1 / 256) * (↑I.k : ENNReal) < (↑(FactorWidthTwoPptChannelCompositions.fw (I.X.map Rat.cast)) : ENNReal)) fun (I : FactorWidthTwoPptChannelCompositions.FWInstance) => (I.X.map Rat.cast).PosSemidef) ∧ FactorWidthTwoPptChannelCompositions.PromiseNPHard FactorWidthTwoPptChannelCompositions.encDOCPair (fun (I : FactorWidthTwoPptChannelCompositions.DOCPairInstance) => FactorWidthTwoPptChannelCompositions.tcpWidth (I.first.comp I.second) ≤ (↑I.k : ℕ∞)) (fun (I : FactorWidthTwoPptChannelCompositions.DOCPairInstance) => (1 + 1 / 256) * (↑I.k : ENNReal) < (↑(FactorWidthTwoPptChannelCompositions.tcpWidth (I.first.comp I.second)) : ENNReal)) (FactorWidthTwoPptChannelCompositions.DOCPairInstance.Promise m)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℕ∞"
+      ],
+      "name": "FactorWidthTwoPptChannelCompositions.encoding",
+      "statement": "∃ (m : ℕ), 3 ≤ m ∧ ∀ (n : ℕ), 1 ≤ n → ∀ (X : Matrix (Fin n) (Fin n) ℝ), X.PosSemidef → ∃ (T₁ : FactorWidthTwoPptChannelCompositions.DOCTriple (2 * m * n)) (T₂ : FactorWidthTwoPptChannelCompositions.DOCTriple (2 * m * n)), T₁.IsRealDOC ∧ T₂.IsRealDOC ∧ FactorWidthTwoPptChannelCompositions.IsChannel (FactorWidthTwoPptChannelCompositions.docMap T₁) ∧ FactorWidthTwoPptChannelCompositions.IsChannel (FactorWidthTwoPptChannelCompositions.docMap T₂) ∧ FactorWidthTwoPptChannelCompositions.IsStrictPPT (FactorWidthTwoPptChannelCompositions.docMap T₁) ∧ FactorWidthTwoPptChannelCompositions.IsStrictPPT (FactorWidthTwoPptChannelCompositions.docMap T₂) ∧ FactorWidthTwoPptChannelCompositions.IsEntanglementBreaking (FactorWidthTwoPptChannelCompositions.docMap T₁ ∘ FactorWidthTwoPptChannelCompositions.docMap T₂) ∧ FactorWidthTwoPptChannelCompositions.fw T₁.B ≤ ↑m ∧ FactorWidthTwoPptChannelCompositions.fw T₁.C ≤ ↑m ∧ FactorWidthTwoPptChannelCompositions.fw T₂.B ≤ ↑m ∧ FactorWidthTwoPptChannelCompositions.fw T₂.C ≤ ↑m ∧ FactorWidthTwoPptChannelCompositions.fw (T₁.comp T₂).B ≤ ↑m ∧ FactorWidthTwoPptChannelCompositions.fw (T₁.comp T₂).C ≤ ↑m ∧ FactorWidthTwoPptChannelCompositions.fw X ≤ FactorWidthTwoPptChannelCompositions.tcpWidth (T₁.comp T₂) ∧ FactorWidthTwoPptChannelCompositions.tcpWidth (T₁.comp T₂) ≤ max (↑m) (FactorWidthTwoPptChannelCompositions.fw X) ∧ (↑m ≤ FactorWidthTwoPptChannelCompositions.fw X → FactorWidthTwoPptChannelCompositions.tcpWidth (T₁.comp T₂) = FactorWidthTwoPptChannelCompositions.fw X)",
+      "statement_sha256": "50aed7efec92030b77dd1f6ba72ce60f8e86130f85c503282242f12d37ec2985",
+      "statement_typed": "∃ (m : ℕ), 3 ≤ m ∧ ∀ (n : ℕ), 1 ≤ n → ∀ (X : Matrix (Fin n) (Fin n) ℝ), X.PosSemidef → ∃ (T₁ : FactorWidthTwoPptChannelCompositions.DOCTriple (2 * m * n)) (T₂ : FactorWidthTwoPptChannelCompositions.DOCTriple (2 * m * n)), T₁.IsRealDOC ∧ T₂.IsRealDOC ∧ FactorWidthTwoPptChannelCompositions.IsChannel (FactorWidthTwoPptChannelCompositions.docMap T₁) ∧ FactorWidthTwoPptChannelCompositions.IsChannel (FactorWidthTwoPptChannelCompositions.docMap T₂) ∧ FactorWidthTwoPptChannelCompositions.IsStrictPPT (FactorWidthTwoPptChannelCompositions.docMap T₁) ∧ FactorWidthTwoPptChannelCompositions.IsStrictPPT (FactorWidthTwoPptChannelCompositions.docMap T₂) ∧ FactorWidthTwoPptChannelCompositions.IsEntanglementBreaking (FactorWidthTwoPptChannelCompositions.docMap T₁ ∘ FactorWidthTwoPptChannelCompositions.docMap T₂) ∧ FactorWidthTwoPptChannelCompositions.fw T₁.B ≤ (↑m : ℕ∞) ∧ FactorWidthTwoPptChannelCompositions.fw T₁.C ≤ (↑m : ℕ∞) ∧ FactorWidthTwoPptChannelCompositions.fw T₂.B ≤ (↑m : ℕ∞) ∧ FactorWidthTwoPptChannelCompositions.fw T₂.C ≤ (↑m : ℕ∞) ∧ FactorWidthTwoPptChannelCompositions.fw (T₁.comp T₂).B ≤ (↑m : ℕ∞) ∧ FactorWidthTwoPptChannelCompositions.fw (T₁.comp T₂).C ≤ (↑m : ℕ∞) ∧ FactorWidthTwoPptChannelCompositions.fw X ≤ FactorWidthTwoPptChannelCompositions.tcpWidth (T₁.comp T₂) ∧ FactorWidthTwoPptChannelCompositions.tcpWidth (T₁.comp T₂) ≤ max (↑m : ℕ∞) (FactorWidthTwoPptChannelCompositions.fw X) ∧ ((↑m : ℕ∞) ≤ FactorWidthTwoPptChannelCompositions.fw X → FactorWidthTwoPptChannelCompositions.tcpWidth (T₁.comp T₂) = FactorWidthTwoPptChannelCompositions.fw X)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ENNReal",
+        "Nat.cast : ℕ → ℕ∞",
+        "Rat.cast : ℚ → ℝ"
+      ],
+      "name": "FactorWidthTwoPptChannelCompositions.fw_gap_np_hard",
+      "statement": "FactorWidthTwoPptChannelCompositions.HastadE3SAT → FactorWidthTwoPptChannelCompositions.PromiseNPHard FactorWidthTwoPptChannelCompositions.encFW (fun (I : FactorWidthTwoPptChannelCompositions.FWInstance) => FactorWidthTwoPptChannelCompositions.fw (I.X.map Rat.cast) ≤ ↑I.k) (fun (I : FactorWidthTwoPptChannelCompositions.FWInstance) => (1 + 1 / 256) * ↑I.k < ↑(FactorWidthTwoPptChannelCompositions.fw (I.X.map Rat.cast))) fun (I : FactorWidthTwoPptChannelCompositions.FWInstance) => (I.X.map Rat.cast).PosSemidef",
+      "statement_sha256": "d871bb2e851e7bb3f16e5d851de8b3e08e1369d7d3d381c51568f17bcd6d35fc",
+      "statement_typed": "FactorWidthTwoPptChannelCompositions.HastadE3SAT → FactorWidthTwoPptChannelCompositions.PromiseNPHard FactorWidthTwoPptChannelCompositions.encFW (fun (I : FactorWidthTwoPptChannelCompositions.FWInstance) => FactorWidthTwoPptChannelCompositions.fw (I.X.map Rat.cast) ≤ (↑I.k : ℕ∞)) (fun (I : FactorWidthTwoPptChannelCompositions.FWInstance) => (1 + 1 / 256) * (↑I.k : ENNReal) < (↑(FactorWidthTwoPptChannelCompositions.fw (I.X.map Rat.cast)) : ENNReal)) fun (I : FactorWidthTwoPptChannelCompositions.FWInstance) => (I.X.map Rat.cast).PosSemidef"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ENNReal",
+        "Nat.cast : ℕ → ℕ∞",
+        "Rat.cast : ℚ → ℝ"
+      ],
+      "name": "FactorWidthTwoPptChannelCompositions.fw_gap_np_hard_ge",
+      "statement": "FactorWidthTwoPptChannelCompositions.HastadE3SAT → ∀ (kmin : ℕ), FactorWidthTwoPptChannelCompositions.PromiseNPHard FactorWidthTwoPptChannelCompositions.encFW (fun (I : FactorWidthTwoPptChannelCompositions.FWInstance) => FactorWidthTwoPptChannelCompositions.fw (I.X.map Rat.cast) ≤ ↑I.k) (fun (I : FactorWidthTwoPptChannelCompositions.FWInstance) => (1 + 1 / 256) * ↑I.k < ↑(FactorWidthTwoPptChannelCompositions.fw (I.X.map Rat.cast))) fun (I : FactorWidthTwoPptChannelCompositions.FWInstance) => (I.X.map Rat.cast).PosSemidef ∧ kmin ≤ I.k",
+      "statement_sha256": "c469cb18e08f49233837f9fa19db319ff7bc456126fbf87ed4cd70d2943d65aa",
+      "statement_typed": "FactorWidthTwoPptChannelCompositions.HastadE3SAT → ∀ (kmin : ℕ), FactorWidthTwoPptChannelCompositions.PromiseNPHard FactorWidthTwoPptChannelCompositions.encFW (fun (I : FactorWidthTwoPptChannelCompositions.FWInstance) => FactorWidthTwoPptChannelCompositions.fw (I.X.map Rat.cast) ≤ (↑I.k : ℕ∞)) (fun (I : FactorWidthTwoPptChannelCompositions.FWInstance) => (1 + 1 / 256) * (↑I.k : ENNReal) < (↑(FactorWidthTwoPptChannelCompositions.fw (I.X.map Rat.cast)) : ENNReal)) fun (I : FactorWidthTwoPptChannelCompositions.FWInstance) => (I.X.map Rat.cast).PosSemidef ∧ kmin ≤ I.k"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℕ∞"
+      ],
+      "name": "FactorWidthTwoPptChannelCompositions.linear_growth",
+      "statement": "∃ (m : ℕ), 3 ≤ m ∧ (∀ (n : ℕ), 1 ≤ n → ∀ (X : Matrix (Fin n) (Fin n) ℝ), X.PosSemidef → ∃ (T₁ : FactorWidthTwoPptChannelCompositions.DOCTriple (2 * m * n)) (T₂ : FactorWidthTwoPptChannelCompositions.DOCTriple (2 * m * n)), T₁.IsRealDOC ∧ T₂.IsRealDOC ∧ FactorWidthTwoPptChannelCompositions.IsChannel (FactorWidthTwoPptChannelCompositions.docMap T₁) ∧ FactorWidthTwoPptChannelCompositions.IsChannel (FactorWidthTwoPptChannelCompositions.docMap T₂) ∧ FactorWidthTwoPptChannelCompositions.IsStrictPPT (FactorWidthTwoPptChannelCompositions.docMap T₁) ∧ FactorWidthTwoPptChannelCompositions.IsStrictPPT (FactorWidthTwoPptChannelCompositions.docMap T₂) ∧ FactorWidthTwoPptChannelCompositions.IsEntanglementBreaking (FactorWidthTwoPptChannelCompositions.docMap T₁ ∘ FactorWidthTwoPptChannelCompositions.docMap T₂) ∧ FactorWidthTwoPptChannelCompositions.fw T₁.B ≤ ↑m ∧ FactorWidthTwoPptChannelCompositions.fw T₁.C ≤ ↑m ∧ FactorWidthTwoPptChannelCompositions.fw T₂.B ≤ ↑m ∧ FactorWidthTwoPptChannelCompositions.fw T₂.C ≤ ↑m ∧ FactorWidthTwoPptChannelCompositions.fw (T₁.comp T₂).B ≤ ↑m ∧ FactorWidthTwoPptChannelCompositions.fw (T₁.comp T₂).C ≤ ↑m ∧ FactorWidthTwoPptChannelCompositions.fw X ≤ FactorWidthTwoPptChannelCompositions.tcpWidth (T₁.comp T₂) ∧ FactorWidthTwoPptChannelCompositions.tcpWidth (T₁.comp T₂) ≤ max (↑m) (FactorWidthTwoPptChannelCompositions.fw X) ∧ (↑m ≤ FactorWidthTwoPptChannelCompositions.fw X → FactorWidthTwoPptChannelCompositions.tcpWidth (T₁.comp T₂) = FactorWidthTwoPptChannelCompositions.fw X)) ∧ (∀ (k : ℕ), m ≤ k → ∃ (T₁ : FactorWidthTwoPptChannelCompositions.DOCTriple (2 * m * k)) (T₂ : FactorWidthTwoPptChannelCompositions.DOCTriple (2 * m * k)), T₁.IsRealDOC ∧ T₂.IsRealDOC ∧ FactorWidthTwoPptChannelCompositions.IsChannel (FactorWidthTwoPptChannelCompositions.docMap T₁) ∧ FactorWidthTwoPptChannelCompositions.IsChannel (FactorWidthTwoPptChannelCompositions.docMap T₂) ∧ FactorWidthTwoPptChannelCompositions.IsStrictPPT (FactorWidthTwoPptChannelCompositions.docMap T₁) ∧ FactorWidthTwoPptChannelCompositions.IsStrictPPT (FactorWidthTwoPptChannelCompositions.docMap T₂) ∧ FactorWidthTwoPptChannelCompositions.IsEntanglementBreaking (FactorWidthTwoPptChannelCompositions.docMap T₁ ∘ FactorWidthTwoPptChannelCompositions.docMap T₂) ∧ FactorWidthTwoPptChannelCompositions.fw (T₁.comp T₂).B ≤ ↑m ∧ FactorWidthTwoPptChannelCompositions.fw (T₁.comp T₂).C ≤ ↑m ∧ FactorWidthTwoPptChannelCompositions.tcpWidth (T₁.comp T₂) = ↑k) ∧ ∀ (d : ℕ), ∃ (w : ℕ), IsGreatest (FactorWidthTwoPptChannelCompositions.compWidths d) ↑w ∧ w ≤ d ∧ (2 * m ^ 2 ≤ d → d / (2 * m) ≤ w)",
+      "statement_sha256": "3d4746c2bd403a91310db684ba0afbc63146eefb3d1cf7377315b0eaf26d66dc",
+      "statement_typed": "∃ (m : ℕ), 3 ≤ m ∧ (∀ (n : ℕ), 1 ≤ n → ∀ (X : Matrix (Fin n) (Fin n) ℝ), X.PosSemidef → ∃ (T₁ : FactorWidthTwoPptChannelCompositions.DOCTriple (2 * m * n)) (T₂ : FactorWidthTwoPptChannelCompositions.DOCTriple (2 * m * n)), T₁.IsRealDOC ∧ T₂.IsRealDOC ∧ FactorWidthTwoPptChannelCompositions.IsChannel (FactorWidthTwoPptChannelCompositions.docMap T₁) ∧ FactorWidthTwoPptChannelCompositions.IsChannel (FactorWidthTwoPptChannelCompositions.docMap T₂) ∧ FactorWidthTwoPptChannelCompositions.IsStrictPPT (FactorWidthTwoPptChannelCompositions.docMap T₁) ∧ FactorWidthTwoPptChannelCompositions.IsStrictPPT (FactorWidthTwoPptChannelCompositions.docMap T₂) ∧ FactorWidthTwoPptChannelCompositions.IsEntanglementBreaking (FactorWidthTwoPptChannelCompositions.docMap T₁ ∘ FactorWidthTwoPptChannelCompositions.docMap T₂) ∧ FactorWidthTwoPptChannelCompositions.fw T₁.B ≤ (↑m : ℕ∞) ∧ FactorWidthTwoPptChannelCompositions.fw T₁.C ≤ (↑m : ℕ∞) ∧ FactorWidthTwoPptChannelCompositions.fw T₂.B ≤ (↑m : ℕ∞) ∧ FactorWidthTwoPptChannelCompositions.fw T₂.C ≤ (↑m : ℕ∞) ∧ FactorWidthTwoPptChannelCompositions.fw (T₁.comp T₂).B ≤ (↑m : ℕ∞) ∧ FactorWidthTwoPptChannelCompositions.fw (T₁.comp T₂).C ≤ (↑m : ℕ∞) ∧ FactorWidthTwoPptChannelCompositions.fw X ≤ FactorWidthTwoPptChannelCompositions.tcpWidth (T₁.comp T₂) ∧ FactorWidthTwoPptChannelCompositions.tcpWidth (T₁.comp T₂) ≤ max (↑m : ℕ∞) (FactorWidthTwoPptChannelCompositions.fw X) ∧ ((↑m : ℕ∞) ≤ FactorWidthTwoPptChannelCompositions.fw X → FactorWidthTwoPptChannelCompositions.tcpWidth (T₁.comp T₂) = FactorWidthTwoPptChannelCompositions.fw X)) ∧ (∀ (k : ℕ), m ≤ k → ∃ (T₁ : FactorWidthTwoPptChannelCompositions.DOCTriple (2 * m * k)) (T₂ : FactorWidthTwoPptChannelCompositions.DOCTriple (2 * m * k)), T₁.IsRealDOC ∧ T₂.IsRealDOC ∧ FactorWidthTwoPptChannelCompositions.IsChannel (FactorWidthTwoPptChannelCompositions.docMap T₁) ∧ FactorWidthTwoPptChannelCompositions.IsChannel (FactorWidthTwoPptChannelCompositions.docMap T₂) ∧ FactorWidthTwoPptChannelCompositions.IsStrictPPT (FactorWidthTwoPptChannelCompositions.docMap T₁) ∧ FactorWidthTwoPptChannelCompositions.IsStrictPPT (FactorWidthTwoPptChannelCompositions.docMap T₂) ∧ FactorWidthTwoPptChannelCompositions.IsEntanglementBreaking (FactorWidthTwoPptChannelCompositions.docMap T₁ ∘ FactorWidthTwoPptChannelCompositions.docMap T₂) ∧ FactorWidthTwoPptChannelCompositions.fw (T₁.comp T₂).B ≤ (↑m : ℕ∞) ∧ FactorWidthTwoPptChannelCompositions.fw (T₁.comp T₂).C ≤ (↑m : ℕ∞) ∧ FactorWidthTwoPptChannelCompositions.tcpWidth (T₁.comp T₂) = (↑k : ℕ∞)) ∧ ∀ (d : ℕ), ∃ (w : ℕ), IsGreatest (FactorWidthTwoPptChannelCompositions.compWidths d) (↑w : ℕ∞) ∧ w ≤ d ∧ (2 * m ^ 2 ≤ d → d / (2 * m) ≤ w)"
+    }
+  ]
+}

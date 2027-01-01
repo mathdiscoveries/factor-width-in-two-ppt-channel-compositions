@@ -1,0 +1,153 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "title": "Factor width in two-PPT-channel compositions",
+  "description": "There is an integer m >= 3 such that every real positive semidefinite n x n matrix X, n >= 1, is encoded by two strictly PPT real DOC channels on M_{2mn}(C) whose composition is entanglement breaking, has coherence matrices of factor width at most m, and has TCP width w with fw(X) <= w <= max{m, fw(X)}. So the largest TCP width of an entanglement-breaking composition of two PPT real DOC maps on M_d(C) is between floor(d/(2m)) and d for d >= 2m^2. Distinguishing fw(X) <= k from fw(X) > (1 + 1/256)k for rational positive semidefinite X is NP-hard under polynomial-time many-one reductions, also when k is at least any fixed bound. So is the same gap for the TCP width of such compositions of rational channels, with k >= m. Theorem 6.5 of Håstad is a cited hypothesis. Lean proves all 6 compared statements, 3 under that hypothesis. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/factor-width-in-two-ppt-channel-compositions",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "theorem proving",
+    "quantum channels",
+    "diagonal orthogonal covariance",
+    "PPT channels",
+    "entanglement breaking",
+    "factor width",
+    "NP-hardness",
+    "hardness of approximation",
+    "quant-ph",
+    "math.OC",
+    "cs.CC",
+    "math.CO",
+    "MSC 2020: 81P40",
+    "MSC 2020: 15B48",
+    "MSC 2020: 68Q17",
+    "MSC 2020: 90C22",
+    "MSC 2020: 68V20"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.25861433",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://mathdiscoveries.org/results/factor-width-in-two-ppt-channel-compositions",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/BF02126799",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.4153/CJM-1959-003-9",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1145/502090.502098",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2612.34631",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://hexagonmath.org/abs/2612.04934v2",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2510.20789",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2510.08518",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2405.11556",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2011.03809",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.24790874",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2609.17411",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/j.laa.2005.03.029",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.22331/q-2021-08-09-519",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/s10107-022-01795-7",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1137/23M1549444",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/j.laa.2026.09.011",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1507.05950",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2205.05110",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2609.32979",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2612.02372",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://github.com/leanprover-community/mathlib4/tree/56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "relation": "references",
+      "resource_type": "other"
+    }
+  ],
+  "notes": "Generated and checked by AI systems; the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs. No human mathematician has yet refereed the proof."
+}
